@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>한붓그리기 퍼즐 한붓길 - 숫자 연결 경로 퍼즐, 무료 온라인 데일리 두뇌 게임·랭킹</title>
+<meta name="description" content="숫자 1부터 순서대로 이으며 모든 칸을 한 번씩 지나가는 한붓그리기 숫자 연결 퍼즐. 매일 새 데일리 3판 세트의 합산 시간으로 랭킹에 도전하고, 연습 모드로 실력을 키워 보세요. 설치 없이 무료!">
+<meta name="keywords" content="한붓그리기, 한붓그리기 퍼즐, 숫자 연결 퍼즐, 경로 퍼즐, 두뇌 게임, 무료 온라인, 데일리 퍼즐, 랭킹">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#6c5ce7">
+<link rel="canonical" href="https://hoony8355.github.io/zip-path/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="한붓길 - 한붓그리기 숫자 연결 퍼즐 (무료 온라인 데일리 퍼즐)">
+<meta property="og:description" content="1부터 순서대로 숫자를 잇고 모든 칸을 한 번에 지나가세요. 매일 새 3판 세트, 합산 시간 랭킹!">
+<meta property="og:url" content="https://hoony8355.github.io/zip-path/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://hoony8355.github.io/zip-path/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="한붓길">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="한붓길 - 한붓그리기 숫자 연결 퍼즐">
+<meta name="twitter:description" content="1부터 순서대로 숫자를 잇고 모든 칸을 한 번에 지나가세요. 매일 새 3판 세트, 합산 시간 랭킹!">
+<meta name="twitter:image" content="https://hoony8355.github.io/zip-path/og.jpg">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"한붓길","alternateName":"한붓그리기 숫자 연결 퍼즐","description":"격자에 박힌 숫자 1부터 순서대로 지나며 모든 칸을 정확히 한 번씩 통과하는 하나의 경로를 그리는 한붓그리기 숫자 연결 퍼즐 게임. 매일 새 데일리 세트와 무한 연습 모드, 합산 시간 랭킹 제공.","url":"https://hoony8355.github.io/zip-path/","applicationCategory":"GameApplication","genre":["퍼즐","경로 퍼즐","두뇌 게임"],"operatingSystem":"Web","browserRequirements":"JavaScript 사용 가능한 최신 브라우저","inLanguage":"ko","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"한붓그리기 숫자 연결 퍼즐은 어떤 게임인가요?","acceptedAnswer":{"@type":"Answer","text":"격자 안에 박힌 숫자 1, 2, 3 … k를 순서대로 지나면서 모든 칸을 정확히 한 번씩만 통과하는 하나의 선을 그리는 경로 퍼즐입니다. 상하좌우로만 이동할 수 있고 같은 칸을 두 번 지날 수 없습니다."}},
+{"@type":"Question","name":"정답이 하나뿐인가요? 제 경로가 안내와 달라도 클리어되나요?","acceptedAnswer":{"@type":"Answer","text":"모든 판은 반드시 풀 수 있도록 정답 경로를 먼저 만든 뒤 숫자를 배치합니다. 다만 정답이 하나로 고정되지는 않으며, 모든 칸을 한 번씩 지나고 숫자를 1부터 순서대로 통과했다면 정답 경로와 달라도 클리어로 인정합니다."}},
+{"@type":"Question","name":"오늘의 퍼즐은 모두 같은 문제인가요?","acceptedAnswer":{"@type":"Answer","text":"네. 한국 시간 기준으로 같은 날짜에는 모든 이용자가 같은 3판 세트를 풉니다. 자정에 새 세트로 바뀌고, 요일마다 격자 크기가 달라져 월요일은 가볍게, 주말은 조금 더 어렵게 구성됩니다."}},
+{"@type":"Question","name":"랭킹은 어떻게 매겨지나요?","acceptedAnswer":{"@type":"Answer","text":"오늘의 세트 3판을 모두 푼 합산 시간(초, 소수 첫째 자리)이 짧을수록 높은 순위입니다. 힌트를 한 번 쓸 때마다 10초가 더해지며, 닉네임만 입력하면 오늘, 이번 주, 전체 랭킹에 등록됩니다."}},
+{"@type":"Question","name":"경로를 잘못 그렸을 때는 어떻게 하나요?","acceptedAnswer":{"@type":"Answer","text":"손가락을 이전 칸 쪽으로 되돌리면 선이 한 칸씩 지워지고, 선 위의 칸을 다시 누르면 그 칸까지 되감깁니다. 되돌리기 버튼으로 한 칸씩 지우거나 초기화 버튼으로 처음부터 다시 그릴 수도 있습니다. 시간은 초기화해도 계속 흐릅니다."}},
+{"@type":"Question","name":"힌트는 어떻게 쓰나요?","acceptedAnswer":{"@type":"Answer","text":"힌트 버튼을 누르면 다음에 가야 할 칸 한 개가 반짝입니다. 사용할 때마다 기록에 10초의 페널티가 더해지므로 랭킹을 노린다면 아껴 쓰세요. 연습 모드에서도 같은 규칙이 적용됩니다."}},
+{"@type":"Question","name":"회원가입이나 설치가 필요한가요?","acceptedAnswer":{"@type":"Answer","text":"필요 없습니다. 브라우저에서 바로 즐기는 무료 온라인 게임이며, 기록과 연속 출석 정보는 내 기기의 브라우저에만 저장됩니다. 랭킹 등록 시에도 닉네임 외의 개인정보는 받지 않습니다."}}
+]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://hoony8355.github.io/"},{"@type":"ListItem","position":2,"name":"한붓길","item":"https://hoony8355.github.io/zip-path/"}]}
+</script>
+<script src="https://hoony8355.github.io/site-hub/hubkit.js"></script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8240152082486968" crossorigin="anonymous"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-H78FYYLN2B"></script>
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
+gtag('js',new Date());gtag('config','G-H78FYYLN2B');
+</script>
+<style>
+:root{--bg:#f7f6ff;--fg:#25223a;--card:#ffffff;--line:#dcd8f2;--accent:#6c5ce7;--muted:#6f6b8a;--vis:#ece9ff}
+body.dark{--bg:#14121f;--fg:#ece9ff;--card:#1f1c30;--line:#37325a;--accent:#a29bfe;--muted:#a8a3c8;--vis:#2c2750}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:'Segoe UI','Apple SD Gothic Neo','Malgun Gothic',sans-serif;line-height:1.7;transition:background .25s,color .25s}
+header,main,footer{max-width:760px;margin:0 auto;padding:0 14px}
+header{display:flex;align-items:center;justify-content:space-between;padding-top:14px;gap:10px}
+h1{font-size:1.35rem;margin:0;line-height:1.35}
+h2{font-size:1.2rem;margin:1.8rem 0 .5rem}
+h3{font-size:1.02rem;margin:1.2rem 0 .3rem}
+a{color:var(--accent)}
+.sub{color:var(--muted);margin:.2rem 0 .6rem;font-size:.92rem}
+button,select{font:inherit;cursor:pointer;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:10px;padding:.45rem .8rem}
+button:hover{border-color:var(--accent)}
+button:focus-visible,#boardWrap:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+button.primary{background:var(--accent);color:#fff;border-color:var(--accent);font-weight:700}
+body.dark button.primary{color:#14121f}
+button:disabled{opacity:.45;cursor:default}
+.tabs{display:flex;gap:6px;margin:.4rem 0;flex-wrap:wrap;align-items:center}
+.tabs button.on{background:var(--accent);color:#fff;border-color:var(--accent);font-weight:700}
+body.dark .tabs button.on{color:#14121f}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin:.5rem 0;min-height:2.6rem}
+#steps{display:flex;gap:6px;flex-wrap:wrap}
+.chip{border:1px solid var(--line);background:var(--card);border-radius:99px;padding:.15rem .7rem;font-size:.85rem;font-variant-numeric:tabular-nums}
+.chip.cur{border-color:var(--accent);color:var(--accent);font-weight:700}
+.chip.ok{background:var(--vis)}
+#timer{font-variant-numeric:tabular-nums;font-weight:800;font-size:1.25rem}
+#msg{min-height:3em;text-align:center;font-weight:600;margin:.3rem 0;font-size:.95rem}
+#boardWrap{position:relative;width:min(100%,520px);aspect-ratio:1;margin:0 auto;border:3px solid var(--fg);border-radius:10px;overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none;background:var(--card)}
+#svg{display:block;width:100%;height:100%}
+.cl{fill:var(--card);stroke:var(--line);stroke-width:2}
+.cl.v{fill:var(--vis)}
+.cl.hint{fill:#ffd43b;animation:pulse .7s ease-in-out infinite alternate}
+.cl.bad{fill:#ff6b6b}
+@keyframes pulse{from{opacity:.55}to{opacity:1}}
+.nmT{font-size:40px;font-weight:800;text-anchor:middle;dominant-baseline:central;pointer-events:none;font-family:'Segoe UI','Apple SD Gothic Neo','Malgun Gothic',sans-serif}
+.win .eg{animation:glow .9s ease-in-out 2}
+@keyframes glow{50%{stroke-opacity:.45}}
+.tools{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:.8rem 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px;margin:14px 0}
+.stat{display:flex;gap:10px;flex-wrap:wrap;justify-content:space-around;text-align:center;font-size:.85rem;color:var(--muted)}
+.stat b{display:block;font-size:1.3rem;color:var(--fg)}
+.ad{min-height:280px;margin:16px 0;text-align:center;overflow:hidden}
+#doneBox{display:none}
+#doneBox pre{white-space:pre-wrap;font:inherit;margin:.4rem 0}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.55);display:none;align-items:center;justify-content:center;z-index:1000;padding:16px}
+.modal.show{display:flex}
+.modal .b{background:var(--card);color:var(--fg);border-radius:16px;padding:20px;max-width:360px;width:100%;text-align:center}
+.modal .big{font-size:2.2rem;font-weight:800;color:var(--accent);font-variant-numeric:tabular-nums}
+.modal pre{font:inherit;text-align:left;white-space:pre-wrap;background:var(--bg);border-radius:10px;padding:8px 12px;margin:.6rem 0}
+table.dt{border-collapse:collapse;width:100%;font-size:.9rem}
+table.dt th,table.dt td{border:1px solid var(--line);padding:.35rem .5rem;text-align:center}
+table.dt th{background:var(--vis)}
+details{border-top:1px solid var(--line);padding:.5rem 0}
+summary{cursor:pointer;font-weight:700}
+footer{padding-bottom:2rem;color:var(--muted);font-size:.9rem}
+</style>
+</head>
+<body>
+<header>
+  <div><h1>🧵 한붓길 - 한붓그리기 숫자 연결 퍼즐</h1><div class="sub">1부터 순서대로, 모든 칸을 한 번에 · 매일 새 데일리 퍼즐</div></div>
+  <button id="darkBtn" aria-label="다크 모드 전환">🌙</button>
+</header>
+<noscript><p style="max-width:760px;margin:1rem auto;padding:0 14px"><b>한붓길</b>은 자바스크립트로 동작하는 무료 온라인 한붓그리기 숫자 연결 퍼즐입니다. 브라우저에서 자바스크립트를 켜 주세요. 아래 설명 글은 자바스크립트 없이도 읽을 수 있습니다.</p></noscript>
+<main>
+  <div class="tabs" role="tablist">
+    <button id="tabDaily" class="on" role="tab" aria-label="오늘의 퍼즐 세트">📅 오늘의 퍼즐</button>
+    <button id="tabFree" role="tab" aria-label="연습 모드">🎲 연습</button>
+    <select id="sizeSel" aria-label="연습 격자 크기" style="display:none">
+      <option value="5">5×5</option><option value="6" selected>6×6</option><option value="7">7×7</option><option value="8">8×8</option>
+    </select>
+  </div>
+  <div class="bar"><div id="steps" aria-label="세트 진행 상황"></div><div id="timer" aria-live="off">0:00.0</div><div id="info" class="sub" style="margin:0"></div></div>
+  <div id="msg" role="status">숫자 1에서 손가락(또는 마우스)을 누른 채 끌어 모든 칸을 지나가세요.</div>
+  <div id="boardWrap" tabindex="0" aria-label="퍼즐 판. 포인터로 끌거나 방향키로 이동합니다. 시작은 Enter."><svg id="svg" viewBox="0 0 600 600" role="img" aria-label="한붓그리기 격자"></svg></div>
+  <div class="tools">
+    <button id="undoBtn" aria-label="한 칸 되돌리기">↩️ 되돌리기</button>
+    <button id="resetBtn" aria-label="경로 초기화">🧹 초기화</button>
+    <button id="hintBtn" aria-label="힌트 보기 (10초 페널티)">💡 힌트 +10초</button>
+    <button id="newBtn" class="primary" aria-label="새 퍼즐" style="display:none">🔄 새 퍼즐</button>
+  </div>
+  <section class="card" id="doneBox" aria-live="polite"></section>
+
+  <div id="rank"></div>
+
+  <div class="ad"><ins class="adsbygoogle" style="display:block;min-height:250px" data-ad-client="ca-pub-8240152082486968" data-ad-format="auto" data-full-width-responsive="true"></ins></div>
+
+  <section class="card" id="mystats"><h2 style="margin-top:0">📊 내 기록</h2>
+    <div class="stat"><div><b id="stSets">0</b>세트 클리어</div><div><b id="stStreak">0</b>연속 출석(일)</div><div><b id="stBest">-</b>세트 최고기록</div><div><b id="stFree">0</b>연습 클리어</div></div>
+  </section>
+
+  <section class="card">
+    <h2 style="margin-top:0">한붓길이란? 한붓그리기 숫자 연결 퍼즐 소개</h2>
+    <p>한붓길은 펜을 떼지 않고 한 번에 그림을 그리는 <b>한붓그리기</b>의 재미를 격자 퍼즐로 옮긴 무료 온라인 게임입니다. 판 위에는 1부터 시작하는 숫자 몇 개가 박혀 있고, 이 숫자를 작은 것부터 순서대로 지나면서 격자의 모든 칸을 단 한 번씩만 통과하는 하나의 선을 그리면 클리어입니다. 규칙은 단 몇 줄이지만 판이 커질수록 머릿속에서 경로를 미리 그려 보는 힘이 필요해서, 단순한 반응 속도 게임이 아니라 진짜 <b>두뇌 게임</b>에 가깝습니다.</p>
+    <p>모든 퍼즐은 컴퓨터가 먼저 격자를 빈틈없이 한 바퀴 도는 정답 경로(해밀턴 경로)를 만든 뒤 그 위에 숫자를 얹어서 만듭니다. 그래서 어떤 판이든 반드시 풀 수 있고, 막힌 것 같아도 어딘가에는 길이 있다는 사실을 믿고 도전할 수 있습니다. 설치나 회원가입 없이 스마트폰, 태블릿, PC 브라우저에서 바로 즐길 수 있는 <b>경로 퍼즐</b>입니다.</p>
+  </section>
+
+  <section class="card">
+    <h2 style="margin-top:0">게임 방법과 규칙</h2>
+    <ol>
+      <li><b>시작은 숫자 1</b>: 숫자 1이 적힌 칸을 누른 채로 시작합니다. 시작 칸을 건드리는 순간부터 타이머가 흐릅니다.</li>
+      <li><b>상하좌우로 한 칸씩</b>: 대각선 이동은 불가능하고, 이미 지난 칸에는 다시 들어갈 수 없습니다. 벽은 없으므로 격자 안의 모든 칸이 길입니다.</li>
+      <li><b>숫자는 순서대로</b>: 1을 지난 뒤에는 2, 그다음은 3처럼 번호 순서대로만 숫자 칸에 들어갈 수 있습니다. 아직 차례가 아닌 숫자 칸은 지나갈 수 없습니다.</li>
+      <li><b>모든 칸을 채우기</b>: 마지막 숫자까지 이으면서 빈 칸이 하나도 남지 않게 경로를 완성하면 클리어입니다. 정답과 똑같을 필요는 없고, 조건을 만족하는 경로라면 모두 인정됩니다.</li>
+    </ol>
+    <h3>조작법</h3>
+    <ul>
+      <li>손가락이나 마우스로 1에서 시작해 끌면 선이 따라옵니다. 칸을 하나씩 탭해서 이어가도 됩니다.</li>
+      <li>직전 칸 방향으로 되돌아가면 선이 한 칸씩 지워지고, 이미 그린 선 위의 칸을 다시 누르면 그 칸까지 한꺼번에 되감깁니다.</li>
+      <li>키보드로는 판을 선택한 뒤 Enter로 시작하고 방향키로 이동, Backspace로 한 칸 되돌립니다.</li>
+      <li>힌트는 다음에 갈 칸 하나를 알려 주는 대신 기록에 10초가 추가됩니다.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2 style="margin-top:0">모드와 랭킹 안내</h2>
+    <h3>오늘의 퍼즐 (데일리 퍼즐)</h3>
+    <p>한국 시간 기준으로 날짜마다 새 세트가 열리며, 같은 날에는 전 세계 모든 이용자가 같은 3판을 풉니다. 세트는 쉬움, 보통, 어려움 순서로 진행되고 세 판의 시간을 모두 더한 <b>합산 시간</b>이 오늘의 기록입니다. 세 판을 모두 끝내면 닉네임을 입력해 오늘, 이번 주, 전체 <b>랭킹</b>에 등록할 수 있습니다. 힌트를 쓸 때마다 10초가 더해지고, 한 번 등록한 날에는 더 빠른 기록이 나왔을 때만 갱신됩니다.</p>
+    <h3>연습 모드</h3>
+    <p>5×5부터 8×8까지 원하는 크기를 골라 무작위 퍼즐을 무한히 풀 수 있습니다. 랭킹에는 반영되지 않지만 크기별 최고 기록이 내 기기에 저장되므로, 데일리 퍼즐 전에 손을 푸는 용도로 좋습니다.</p>
+    <h3>요일별 난이도</h3>
+    <p>격자가 커질수록 가능한 경로의 수가 폭발적으로 늘어나 어려워집니다. 또 같은 격자라도 숫자가 적을수록 단서가 줄어들어 난도가 올라갑니다. 세트의 1판은 숫자를 넉넉하게(칸 수 변 길이+3개), 2판은 보통(+2개), 3판은 가장 적게(+1개) 배치합니다.</p>
+    <table class="dt">
+      <thead><tr><th>요일</th><th>1판 (쉬움)</th><th>2판 (보통)</th><th>3판 (어려움)</th></tr></thead>
+      <tbody>
+        <tr><td>월</td><td>5×5</td><td>5×5</td><td>6×6</td></tr>
+        <tr><td>화</td><td>5×5</td><td>6×6</td><td>6×6</td></tr>
+        <tr><td>수</td><td>5×5</td><td>6×6</td><td>7×7</td></tr>
+        <tr><td>목</td><td>6×6</td><td>6×6</td><td>7×7</td></tr>
+        <tr><td>금</td><td>6×6</td><td>7×7</td><td>7×7</td></tr>
+        <tr><td>토</td><td>7×7</td><td>7×7</td><td>8×8</td></tr>
+        <tr><td>일</td><td>6×6</td><td>7×7</td><td>8×8</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <div class="ad"><ins class="adsbygoogle" style="display:block;min-height:250px" data-ad-client="ca-pub-8240152082486968" data-ad-format="auto" data-full-width-responsive="true"></ins></div>
+
+  <section class="card">
+    <h2 style="margin-top:0">풀이 요령: 한붓그리기 퍼즐을 빠르게 푸는 법</h2>
+    <h3>1. 양 끝 숫자부터 역산하기</h3>
+    <p>경로는 숫자 1에서 시작해 마지막 숫자에서 끝나는 것이 보통입니다. 시작점과 끝점이 정해져 있다는 점을 이용해, 마지막 숫자 쪽에서 거꾸로 길을 그려 보세요. 앞에서만 밀고 나가면 중반에 막히지만 양쪽에서 좁혀 오면 가운데 빈 칸이 자연스럽게 드러납니다. 마지막 숫자 주변의 칸 중 다른 길이 없는 칸이 있다면 그곳은 끝점 직전에 지나야 하는 칸입니다.</p>
+    <h3>2. 모서리와 막다른 칸을 먼저 처리</h3>
+    <p>모서리 칸은 이웃이 두 칸뿐이고 가장자리 칸은 세 칸뿐입니다. 경로는 모든 칸에서 들어오고 나가야 하므로, 이웃이 두 칸인 모서리는 사실상 그 두 이웃과 반드시 이어집니다. 어떤 칸의 이웃이 이미 지난 칸이나 숫자 순서 때문에 막혀서 하나만 남았다면 그 칸은 경로의 끝이거나 반드시 특정 방향으로만 들어와야 한다는 뜻입니다. 이런 칸을 먼저 확정하면 선택지가 확 줄어듭니다.</p>
+    <h3>3. 외톨이 칸을 만들지 않기</h3>
+    <p>선을 그릴 때마다 아직 지나지 않은 칸이 고립되지 않는지 확인하세요. 지나간 선이 벽처럼 판을 갈라서 한쪽 영역이 다른 쪽과 단절되면 그 판은 더 풀 수 없습니다. 특히 가장자리를 따라 바깥쪽부터 감아 들어가는 방식은 안쪽 영역을 한 덩어리로 남겨 둘 수 있어 안정적입니다.</p>
+    <h3>4. 홀짝 격자 색칠 논리</h3>
+    <p>격자를 체스판처럼 두 색으로 칠하면 한 칸 움직일 때마다 색이 반드시 바뀝니다. 즉 경로는 흑, 백, 흑, 백 순서로 번갈아 칸을 지납니다. 두 숫자 사이의 거리(맨해튼 거리)와 그 사이에서 지나야 하는 칸 수는 홀짝이 일치해야 합니다. 예를 들어 숫자 3과 4가 같은 색 칸에 있다면 둘 사이에는 홀수 개의 칸이 들어가야 한다는 식입니다. 또 칸 수가 홀수인 격자(5×5, 7×7)는 흑과 백의 개수가 한 칸 차이가 나므로 시작과 끝이 모두 수가 더 많은 색이어야 합니다. 이 논리를 알면 불가능한 우회로를 빠르게 걸러낼 수 있습니다.</p>
+    <h3>5. 숫자 사이를 구간으로 나누기</h3>
+    <p>1에서 2까지, 2에서 3까지처럼 구간을 따로 생각하면 큰 판도 작은 퍼즐 여러 개로 쪼개집니다. 각 구간의 길이(지나야 하는 칸 수)를 대략 어림해 보고, 전체 칸 수를 구간 수로 나눈 값과 비교해 어느 구간이 크게 돌아가야 하는지 판단하세요. 가까이 붙어 있는 두 숫자 사이에 긴 우회로가 필요하다면 그 사이에 넓은 빈 영역을 끼워 넣어야 한다는 신호입니다.</p>
+    <h3>6. 막히면 되감기, 그래도 안 되면 힌트</h3>
+    <p>틀린 길을 고집하기보다 과감하게 되감아 보는 편이 빠릅니다. 선을 되돌리는 데는 시간 페널티가 없고, 힌트만 10초가 추가됩니다. 랭킹을 노린다면 힌트를 쓰지 않고 30초 이상 막히는 지점이 어디인지 기억해 두었다가 연습 모드에서 같은 유형을 반복해서 풀어 보세요.</p>
+  </section>
+
+  <section class="card">
+    <h2 style="margin-top:0">이 퍼즐이 두뇌에 좋은 이유</h2>
+    <p>한붓길은 공간 지각력, 계획 수립 능력, 작업 기억력을 한꺼번에 사용합니다. 몇 수 앞을 머릿속에서 시뮬레이션해야 하고, 막혔을 때 어디서부터 다시 풀지 판단하는 과정에서 문제 해결 전략도 자연스럽게 연습됩니다. 한 판이 길어야 1~2분이라 출퇴근길이나 쉬는 시간에 즐기기 좋고, 매일 같은 시간에 세트 하나만 푸는 습관을 만들면 가볍게 두뇌를 깨우는 루틴이 됩니다. 친구와 같은 날 같은 문제를 풀고 합산 시간을 비교하는 재미도 있습니다.</p>
+  </section>
+
+  <section class="card">
+    <h2 style="margin-top:0">자주 묻는 질문</h2>
+    <details><summary>한붓그리기 숫자 연결 퍼즐은 어떤 게임인가요?</summary><p>격자 안에 박힌 숫자 1, 2, 3 … k를 순서대로 지나면서 모든 칸을 정확히 한 번씩만 통과하는 하나의 선을 그리는 경로 퍼즐입니다. 상하좌우로만 이동할 수 있고 같은 칸을 두 번 지날 수 없습니다.</p></details>
+    <details><summary>정답이 하나뿐인가요? 제 경로가 안내와 달라도 클리어되나요?</summary><p>모든 판은 반드시 풀 수 있도록 정답 경로를 먼저 만든 뒤 숫자를 배치합니다. 다만 정답이 하나로 고정되지는 않으며, 모든 칸을 한 번씩 지나고 숫자를 1부터 순서대로 통과했다면 정답 경로와 달라도 클리어로 인정합니다.</p></details>
+    <details><summary>오늘의 퍼즐은 모두 같은 문제인가요?</summary><p>네. 한국 시간 기준으로 같은 날짜에는 모든 이용자가 같은 3판 세트를 풉니다. 자정에 새 세트로 바뀌고, 요일마다 격자 크기가 달라져 월요일은 가볍게, 주말은 조금 더 어렵게 구성됩니다.</p></details>
+    <details><summary>랭킹은 어떻게 매겨지나요?</summary><p>오늘의 세트 3판을 모두 푼 합산 시간(초, 소수 첫째 자리)이 짧을수록 높은 순위입니다. 힌트를 한 번 쓸 때마다 10초가 더해지며, 닉네임만 입력하면 오늘, 이번 주, 전체 랭킹에 등록됩니다.</p></details>
+    <details><summary>경로를 잘못 그렸을 때는 어떻게 하나요?</summary><p>손가락을 이전 칸 쪽으로 되돌리면 선이 한 칸씩 지워지고, 선 위의 칸을 다시 누르면 그 칸까지 되감깁니다. 되돌리기 버튼으로 한 칸씩 지우거나 초기화 버튼으로 처음부터 다시 그릴 수도 있습니다. 시간은 초기화해도 계속 흐릅니다.</p></details>
+    <details><summary>힌트는 어떻게 쓰나요?</summary><p>힌트 버튼을 누르면 다음에 가야 할 칸 한 개가 반짝입니다. 사용할 때마다 기록에 10초의 페널티가 더해지므로 랭킹을 노린다면 아껴 쓰세요. 연습 모드에서도 같은 규칙이 적용됩니다.</p></details>
+    <details><summary>회원가입이나 설치가 필요한가요?</summary><p>필요 없습니다. 브라우저에서 바로 즐기는 무료 온라인 게임이며, 기록과 연속 출석 정보는 내 기기의 브라우저에만 저장됩니다. 랭킹 등록 시에도 닉네임 외의 개인정보는 받지 않습니다.</p></details>
+  </section>
+
+  <section class="card">
+    <h2 style="margin-top:0">업데이트 및 운영 안내</h2>
+    <p>한붓길은 2026년 12월 27일에 문을 열었습니다. 앞으로 더 큰 격자와 벽이 있는 변형 규칙, 주간 챌린지 등을 차근차근 추가할 예정입니다. 퍼즐은 모두 프로그램이 자동으로 만들며, 데일리 세트는 날짜를 시드로 사용하기 때문에 서버 없이도 모든 이용자에게 같은 문제가 제공됩니다. 오류나 개선 의견은 아래 푸터의 운영자 사이트를 통해 알려 주세요. 광고는 사이트 운영 비용을 충당하기 위해 게재되며, 게임 진행을 방해하지 않는 위치에만 둡니다.</p>
+  </section>
+
+  <div id="more" style="margin:1rem 0"></div>
+</main>
+<footer>
+  <p><a href="privacy.html">개인정보처리방침</a> · 문의: <a href="https://hoony8355.github.io/">hoony8355.github.io</a></p>
+  <p>© 2026 한붓길. 모든 퍼즐은 자동 생성됩니다.</p>
+</footer>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="결과"><div class="b" id="modalBody"></div></div>
+
+<script>
+(function(){
+'use strict';
+var SITE='zip-path',BASE='https://hoony8355.github.io/zip-path/';
+var $=function(id){return document.getElementById(id)};
+var LS={get:function(k,d){try{var v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set:function(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+function HK(){return window.HubKit}
+function today(){return new Date(Date.now()+324e5).toISOString().slice(0,10).replace(/-/g,'')}
+if(HK()){HubKit.init({site:SITE,order:'asc',unit:'time',name:'한붓길'})}
+
+/* ---------- 난수 / 퍼즐 생성 ---------- */
+function hashStr(s){var h=2166136261>>>0;for(var i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619)>>>0}return h>>>0}
+function mulberry(a){return function(){a=(a+0x6D2B79F5)|0;var t=Math.imul(a^(a>>>15),1|a);t=(t+Math.imul(t^(t>>>7),61|t))^t;return((t^(t>>>14))>>>0)/4294967296}}
+var NBC={};
+function nbrs(n){if(NBC[n])return NBC[n];var N=n*n,a=[];for(var c=0;c<N;c++){var x=c%n,y=(c-x)/n,l=[];if(y>0)l.push(c-n);if(x>0)l.push(c-1);if(x<n-1)l.push(c+1);if(y<n-1)l.push(c+n);a.push(l)}return NBC[n]=a}
+function genPath(n,rnd){
+  var N=n*n,NB=nbrs(n);
+  for(var att=0;att<2000;att++){
+    var vis=new Uint8Array(N),path=[],nodes=0,limit=4000;
+    var dfs=function(c){
+      if(nodes>limit)return false;
+      vis[c]=1;path.push(c);nodes++;
+      if(path.length===N)return true;
+      // 가지치기: 고립 칸 / 막다른 칸 2개 이상
+      var ends=0,bad=false;
+      for(var u=0;u<N;u++){if(vis[u])continue;var d=0,l=NB[u];for(var q=0;q<l.length;q++){if(!vis[l[q]]||l[q]===c)d++}if(d===0){bad=true;break}if(d===1)ends++}
+      if(!bad&&ends<=1){
+        var cand=[],l2=NB[c];
+        for(var i=0;i<l2.length;i++){var m=l2[i];if(vis[m])continue;var dg=0,l3=NB[m];for(var j=0;j<l3.length;j++)if(!vis[l3[j]])dg++;cand.push([m,dg+(rnd()<0.3?rnd()*4:rnd()*0.9)])}
+        cand.sort(function(a,b){return a[1]-b[1]});
+        for(var z=0;z<cand.length;z++){if(dfs(cand[z][0]))return true;if(nodes>limit)break}
+      }
+      vis[c]=0;path.pop();return false;
+    };
+    if(dfs(Math.floor(rnd()*N)))return path;
+  }
+  // 최후 수단: 뱀 모양 경로
+  var p=[];for(var y=0;y<n;y++)for(var x=0;x<n;x++)p.push(y*n+(y%2?n-1-x:x));return p;
+}
+function placeNums(path,k,rnd){
+  var L=path.length,seg=(L-1)/(k-1),idx=[0],ok=true;
+  for(var j=1;j<k-1;j++){
+    var v=Math.round(j*seg+(rnd()-.5)*seg*.55);
+    v=Math.max(v,idx[j-1]+2);idx.push(v);
+  }
+  idx.push(L-1);
+  if(idx[k-1]-idx[k-2]<2)ok=false;
+  if(!ok){idx=[];for(var q=0;q<k;q++)idx.push(Math.round(q*seg))}
+  var num=new Array(L).fill(0);
+  idx.forEach(function(pi,i){num[path[pi]]=i+1});
+  return num;
+}
+function makePuzzle(n,k,seed){
+  var rnd=mulberry(seed);var path=genPath(n,rnd);
+  return {n:n,k:k,sol:path,num:placeNums(path,k,rnd)};
+}
+/* 해답 탐색(힌트용): 현재 경로에서 이어 완성하는 경로를 찾는다 */
+function solveFrom(P,cur){
+  var n=P.n,N=n*n,NB=nbrs(n),vis=new Uint8Array(N),num=P.num;
+  cur.forEach(function(c){vis[c]=1});
+  var nx=1;cur.forEach(function(c){if(num[c])nx++});
+  var out=cur.slice(),nodes=0,LIM=150000;
+  function ok(head){
+    var rem=0,ends=0,u,l,q,d;
+    for(u=0;u<N;u++){if(vis[u])continue;rem++;d=0;l=NB[u];for(q=0;q<l.length;q++){if(!vis[l[q]]||l[q]===head)d++}if(d===0)return false;if(d===1)ends++}
+    if(ends>1)return false;
+    var seen=new Uint8Array(N),st=[head],cnt=0;seen[head]=1;
+    while(st.length){var c=st.pop();l=NB[c];for(q=0;q<l.length;q++){var m=l[q];if(!vis[m]&&!seen[m]){seen[m]=1;cnt++;st.push(m)}}}
+    return cnt===rem;
+  }
+  function dfs(head,nxt){
+    if(out.length===N)return true;
+    if(++nodes>LIM)return false;
+    var l=NB[head];
+    for(var i=0;i<l.length;i++){
+      var m=l[i];if(vis[m])continue;var q=num[m];if(q&&q!==nxt)continue;
+      vis[m]=1;out.push(m);
+      if(ok(m)&&dfs(m,q?nxt+1:nxt))return true;
+      vis[m]=0;out.pop();if(nodes>LIM)return false;
+    }
+    return false;
+  }
+  if(!ok(cur[cur.length-1]))return null;
+  return dfs(cur[cur.length-1],nx)?out:null;
+}
+
+/* ---------- 상태 ---------- */
+var SIZES=[[6,7,8],[5,5,6],[5,6,6],[5,6,7],[6,6,7],[6,7,7],[7,7,8]];
+var DOW=['일','월','화','수','목','금','토'];
+var EXTRA=[3,2,1],LEVEL=['쉬움','보통','어려움'];
+var mode='daily',date='',sizes=[],rec={t:[],h:[]},idx=0,P=null,path=[],nextNum=1,hints=0,locked=false,solvedView=false;
+var acc=0,tStart=0,running=false,hintCell=-1,badCell=-1,hintTimer=0,pausedHidden=false,playedP=false,freeN=6;
+var board=null;
+
+function dailyPuzzle(i){var n=sizes[i];return makePuzzle(n,n+EXTRA[i],hashStr(SITE+'|'+date+'|'+i))}
+function dowOf(d){return new Date(Date.UTC(+d.slice(0,4),+d.slice(4,6)-1,+d.slice(6,8))).getUTCDay()}
+function fmtT(s){s=+s||0;var m=Math.floor(s/60),r=s-m*60;return m+':'+(r<10?'0':'')+r.toFixed(1)}
+function sum(a){return a.reduce(function(x,y){return x+y},0)}
+function r1(x){return Math.round(x*10)/10}
+function elapsed(){return (acc+(running?performance.now()-tStart:0))/1000}
+function curTime(){return elapsed()+10*hints}
+
+function loadDaily(){
+  mode='daily';date=today();sizes=SIZES[dowOf(date)];
+  rec=LS.get('zp_d_'+date,null)||{t:[],h:[],p:0};
+  if(rec.t.length>=3){idx=2;solvedView=true;P=dailyPuzzle(2);path=P.sol.slice();nextNum=P.k+1;locked=true}
+  else{idx=rec.t.length;solvedView=false;P=dailyPuzzle(idx);path=[];nextNum=1;locked=false}
+  hints=0;acc=0;running=false;hintCell=-1;playedP=!!rec.p;
+  setMsg(solvedView?'오늘의 세트를 모두 클리어했어요! 내일 새 퍼즐이 열립니다.':'숫자 1에서 손가락(또는 마우스)을 누른 채 끌어 모든 칸을 지나가세요.');
+  draw();ui();
+}
+function loadFree(n){
+  mode='free';freeN=n;sizes=[n];solvedView=false;
+  var seed=(Math.random()*4294967296)>>>0;
+  P=makePuzzle(n,n+2,seed);path=[];nextNum=1;hints=0;acc=0;running=false;locked=false;hintCell=-1;playedP=false;
+  setMsg('연습 모드 · '+n+'×'+n+' · 숫자 1에서 시작하세요.');
+  draw();ui();
+}
+function setMsg(t){$('msg').textContent=t}
+
+/* ---------- 그리기 ---------- */
+function hue(stage){return (255+stage*34)%360}
+function draw(){
+  var n=P.n,S=n*100,N=n*n,h='',pos={},i;
+  var svg=$('svg');svg.setAttribute('viewBox','0 0 '+S+' '+S);
+  path.forEach(function(c,k){pos[c]=k});
+  for(i=0;i<N;i++){var x=(i%n)*100,y=Math.floor(i/n)*100;
+    h+='<rect class="cl'+(pos[i]!==undefined?' v':'')+(hintCell===i?' hint':'')+(badCell===i?' bad':'')+'" x="'+x+'" y="'+y+'" width="100" height="100"/>'}
+  var stage=0,stg=[];
+  path.forEach(function(c){if(P.num[c])stage=P.num[c];stg.push(stage)});
+  h+='<g class="eg" stroke-linecap="round" stroke-linejoin="round" fill="none">';
+  for(i=1;i<path.length;i++){var a=path[i-1],b=path[i];
+    h+='<line x1="'+((a%n)*100+50)+'" y1="'+(Math.floor(a/n)*100+50)+'" x2="'+((b%n)*100+50)+'" y2="'+(Math.floor(b/n)*100+50)+'" stroke="hsl('+hue(stg[i-1])+',68%,56%)" stroke-width="34"/>'}
+  h+='</g>';
+  if(path.length&&path.length<N){var hd=path[path.length-1];h+='<circle cx="'+((hd%n)*100+50)+'" cy="'+(Math.floor(hd/n)*100+50)+'" r="22" fill="#fff" stroke="hsl('+hue(stg[stg.length-1])+',68%,40%)" stroke-width="6"/>'}
+  for(i=0;i<N;i++){var q=P.num[i];if(!q)continue;
+    var cx=(i%n)*100+50,cy=Math.floor(i/n)*100+50,on=pos[i]!==undefined;
+    h+='<circle cx="'+cx+'" cy="'+cy+'" r="35" style="fill:'+(on?'hsl('+hue(q)+',68%,42%)':'var(--fg)')+'" stroke="#fff" stroke-width="4"/>';
+    h+='<text class="nmT" x="'+cx+'" y="'+(cy+2)+'" style="fill:'+(on?'#fff':'var(--bg)')+'"'+(q>9?' font-size="34"':'')+'>'+q+'</text>'}
+  svg.innerHTML=h;
+  svg.setAttribute('class',path.length===N?'win':'');
+}
+
+/* ---------- UI ---------- */
+function updTimer(){
+  var t;
+  if(mode==='daily')t=sum(rec.t)+(solvedView?0:curTime());else t=curTime();
+  $('timer').textContent=fmtT(t);
+}
+function ui(){
+  var st='';
+  if(mode==='daily'){
+    for(var i=0;i<3;i++){var cls='chip'+(i<rec.t.length?' ok':(i===idx&&!solvedView?' cur':''));
+      st+='<span class="'+cls+'">'+(i<rec.t.length?'✅':(i+1))+' '+sizes[i]+'×'+sizes[i]+' '+LEVEL[i]+(i<rec.t.length?' · '+fmtT(rec.t[i]):'')+'</span>'}
+    $('info').textContent=hints?'힌트 '+hints+'회 (+'+hints*10+'초)':'';
+  }else{st='<span class="chip cur">연습 '+P.n+'×'+P.n+'</span>';var b=LS.get('zp_b_'+P.n,null);$('info').textContent=(hints?'힌트 '+hints+'회 · ':'')+(b?'최고 '+fmtT(b):'')}
+  $('steps').innerHTML=st;
+  $('tabDaily').classList.toggle('on',mode==='daily');$('tabFree').classList.toggle('on',mode==='free');
+  $('sizeSel').style.display=mode==='free'?'':'none';$('newBtn').style.display=mode==='free'?'':'none';
+  var dis=solvedView||locked;$('undoBtn').disabled=dis||!path.length;$('resetBtn').disabled=dis||!path.length;$('hintBtn').disabled=dis;
+  updTimer();renderStats();
+  var db=$('doneBox');
+  if(mode==='daily'&&solvedView){db.style.display='block';db.innerHTML=doneHtml();var sb=$('shareBtn');if(sb)sb.onclick=function(){share(sb)}}else db.style.display='none';
+}
+function renderStats(){
+  var s=LS.get('zp_stats',{sets:0,streak:0,last:'',best:0,free:0});
+  $('stSets').textContent=s.sets;$('stStreak').textContent=s.streak;$('stBest').textContent=s.best?fmtT(s.best):'-';$('stFree').textContent=s.free||0;
+}
+function shareText(){
+  var tot=r1(sum(rec.t)),hs=sum(rec.h||[]);var d=date;
+  var l='🧵 한붓길 '+d.slice(4,6)+'/'+d.slice(6,8)+'('+DOW[dowOf(d)]+') 오늘의 세트\n⏱ '+fmtT(tot)+(hs?' (힌트 '+hs+'회 +'+hs*10+'초)':' (힌트 없음)')+'\n';
+  rec.t.forEach(function(t,i){var n=sizes[i],r=t/(n*n);var e=r<=1.5?'🟩':r<=2.5?'🟨':r<=4?'🟧':'🟥';l+=e+' '+n+'×'+n+' '+fmtT(t)+'\n'});
+  return l+BASE;
+}
+function share(btn){var t=shareText();if(HK())HubKit.share(t,btn);else if(navigator.clipboard)navigator.clipboard.writeText(t)}
+function doneHtml(){
+  var tot=r1(sum(rec.t));
+  return '<h2 style="margin-top:0">🎉 오늘의 세트 클리어!</h2><div class="stat"><div><b>'+fmtT(tot)+'</b>합산 시간</div>'+rec.t.map(function(t,i){return '<div><b>'+fmtT(t)+'</b>'+sizes[i]+'×'+sizes[i]+'</div>'}).join('')+'</div><div class="tools"><button id="shareBtn" class="primary">📤 결과 공유</button><button id="goFree">🎲 연습 모드로</button></div>';
+}
+document.addEventListener('click',function(e){if(e.target&&e.target.id==='goFree')startFree()});
+
+/* ---------- 타이머 ---------- */
+function startTimer(){if(!running){running=true;tStart=performance.now()}}
+function stopTimer(){if(running){acc+=performance.now()-tStart;running=false}}
+setInterval(function(){if(running)updTimer()},100);
+document.addEventListener('visibilitychange',function(){
+  if(document.hidden){if(running){stopTimer();pausedHidden=true}}
+  else if(pausedHidden){pausedHidden=false;if(!locked&&!solvedView&&path.length)startTimer()}
+});
+
+/* ---------- 플레이 로직 ---------- */
+function recompute(){nextNum=1;path.forEach(function(c){if(P.num[c])nextNum++})}
+function adj(a,b){var n=P.n,d=Math.abs(a-b);return d===n||(d===1&&Math.floor(a/n)===Math.floor(b/n))}
+function firstPlay(){
+  var t=today(),s=LS.get('zp_stats',{sets:0,streak:0,last:'',best:0,free:0});
+  if(s.last!==t){
+    var y=new Date(Date.UTC(+t.slice(0,4),+t.slice(4,6)-1,+t.slice(6,8))-864e5).toISOString().slice(0,10).replace(/-/g,'');
+    s.streak=(s.last===y)?s.streak+1:1;s.last=t;LS.set('zp_stats',s);
+  }
+  if(mode==='daily'){if(!rec.p){rec.p=1;LS.set('zp_d_'+date,rec);if(HK())HubKit.hit('p')}}
+  else if(!playedP){playedP=true;if(HK())HubKit.hit('p')}
+}
+function flashBad(c,text){
+  badCell=c;if(text)setMsg(text);draw();
+  setTimeout(function(){if(badCell===c){badCell=-1;draw()}},280);
+}
+function startAt(c){
+  if(P.num[c]!==1){setMsg('숫자 1이 있는 칸에서 시작해야 해요.');return false}
+  path=[c];recompute();hintCell=-1;firstPlay();startTimer();setMsg('좋아요! 2, 3 … 순서대로 모든 칸을 지나가세요.');draw();ui();return true;
+}
+function tryExtend(c){
+  var q=P.num[c];
+  if(q&&q!==nextNum){flashBad(c,'숫자 '+nextNum+'을(를) 먼저 지나야 해요.');return}
+  path.push(c);if(q)nextNum++;hintCell=-1;
+  if(path.length===P.n*P.n){draw();win();return}
+  draw();ui();
+}
+function step(c){
+  if(locked||solvedView||!path.length)return;
+  var head=path[path.length-1];if(c===head)return;
+  if(path.length>1&&c===path[path.length-2]){var rm=path.pop();if(P.num[rm])nextNum--;hintCell=-1;draw();ui();return}
+  if(path.indexOf(c)>=0)return;
+  if(adj(head,c))tryExtend(c);
+}
+function press(c){
+  if(locked||solvedView)return;
+  if(!path.length){startAt(c);return}
+  var i=path.indexOf(c);
+  if(i>=0){if(i<path.length-1){path.length=i+1;recompute();hintCell=-1;draw();ui()}return}
+  step(c);
+}
+function undo(){if(locked||solvedView||!path.length)return;if(path.length===1){path=[];recompute();draw();ui();return}step(path[path.length-2])}
+function resetPath(){if(locked||solvedView||!path.length)return;path=[];recompute();hintCell=-1;setMsg('다시 1에서 시작하세요. (시간은 계속 흘러요)');draw();ui()}
+function hint(){
+  if(locked||solvedView)return;
+  if(!path.length){setMsg('먼저 숫자 1에서 시작한 뒤 힌트를 쓸 수 있어요.');return}
+  var sol=P.sol,pre=0;while(pre<path.length&&path[pre]===sol[pre])pre++;
+  var nxt=-1;
+  if(pre===path.length)nxt=sol[path.length];
+  else{var f=solveFrom(P,path);if(f)nxt=f[path.length];else{path.length=pre;if(!path.length)path=[sol[0]];recompute();nxt=sol[path.length];setMsg('경로가 막혀서 올바른 곳까지 되감았어요.')}}
+  if(nxt<0||nxt===undefined)return;
+  hints++;hintCell=nxt;clearTimeout(hintTimer);hintTimer=setTimeout(function(){hintCell=-1;draw()},3500);
+  setMsg('💡 반짝이는 칸이 다음 칸이에요. (+10초)');draw();ui();
+}
+function win(){
+  stopTimer();locked=true;
+  var t=r1(curTime());
+  if(mode==='daily'){
+    rec.t.push(t);rec.h.push(hints);LS.set('zp_d_'+date,rec);
+    if(rec.t.length>=3){finishSet();return}
+    setMsg('✅ '+rec.t.length+'판 클리어! '+fmtT(t)+' · 다음 판으로 넘어갑니다…');ui();
+    setTimeout(function(){idx=rec.t.length;P=dailyPuzzle(idx);path=[];nextNum=1;hints=0;acc=0;running=false;locked=false;hintCell=-1;setMsg('다음 판: '+P.n+'×'+P.n+' ('+LEVEL[idx]+')');draw();ui()},1300);
+  }else{
+    var s=LS.get('zp_stats',{sets:0,streak:0,last:'',best:0,free:0});s.free=(s.free||0)+1;LS.set('zp_stats',s);
+    var key='zp_b_'+P.n,b=LS.get(key,null),nb=!b||t<b;if(nb)LS.set(key,t);
+    if(HK())HubKit.hit('c');
+    setMsg('🎉 클리어! '+fmtT(t)+(nb?' · 새 최고 기록!':'')+' — 새 퍼즐을 눌러 계속하세요.');ui();
+  }
+}
+function finishSet(){
+  solvedView=true;locked=true;
+  var tot=r1(sum(rec.t));
+  var s=LS.get('zp_stats',{sets:0,streak:0,last:'',best:0,free:0});s.sets=(s.sets||0)+1;if(!s.best||tot<s.best)s.best=tot;LS.set('zp_stats',s);
+  if(HK())HubKit.hit('c');
+  setMsg('🎉 오늘의 세트 클리어! 합산 '+fmtT(tot));ui();
+  var m=$('modalBody');
+  m.innerHTML='<h3 style="margin:0">🎉 오늘의 세트 클리어!</h3><div class="big">'+fmtT(tot)+'</div><pre>'+shareText().replace(/&/g,'&amp;').replace(/</g,'&lt;')+'</pre><div><button id="mShare" class="primary">📤 결과 공유</button> <button id="mClose">닫기</button></div>';
+  $('modal').classList.add('show');
+  $('mShare').onclick=function(){share($('mShare'))};
+  $('mClose').onclick=function(){$('modal').classList.remove('show')};
+  if(HK()){HubKit.submit(tot,sizes.join('-')).then(function(){if(board)board.refresh()}).catch(function(){})}
+}
+
+/* ---------- 포인터 입력 ---------- */
+var wrap=$('boardWrap'),drag=false,lastPt=null,lastCell=-1;
+function cellAtPt(p){
+  var r=wrap.getBoundingClientRect(),n=P.n;
+  var x=Math.floor((p.x-r.left)/r.width*n),y=Math.floor((p.y-r.top)/r.height*n);
+  if(x<0||y<0||x>=n||y>=n)return -1;return y*n+x;
+}
+wrap.addEventListener('pointerdown',function(e){
+  e.preventDefault();wrap.focus({preventScroll:true});
+  try{wrap.setPointerCapture(e.pointerId)}catch(_){}
+  var p={x:e.clientX,y:e.clientY},c=cellAtPt(p);if(c<0)return;
+  drag=true;lastPt=p;lastCell=c;press(c);
+});
+wrap.addEventListener('pointermove',function(e){
+  if(!drag)return;e.preventDefault();
+  var evs=e.getCoalescedEvents?e.getCoalescedEvents():[];if(!evs.length)evs=[e];
+  evs.forEach(function(ev){
+    var p={x:ev.clientX,y:ev.clientY},r=wrap.getBoundingClientRect(),cs=r.width/P.n;
+    var dx=p.x-lastPt.x,dy=p.y-lastPt.y,d=Math.sqrt(dx*dx+dy*dy),k=Math.max(1,Math.ceil(d/(cs/4)));
+    for(var i=1;i<=k;i++){
+      var q={x:lastPt.x+dx*i/k,y:lastPt.y+dy*i/k},c=cellAtPt(q);
+      if(c>=0&&c!==lastCell){lastCell=c;step(c)}
+    }
+    lastPt=p;
+  });
+});
+function endDrag(){drag=false}
+wrap.addEventListener('pointerup',endDrag);wrap.addEventListener('pointercancel',endDrag);
+wrap.addEventListener('keydown',function(e){
+  var k=e.key,n=P.n;
+  if(k==='Enter'||k===' '){e.preventDefault();if(!path.length){for(var c=0;c<n*n;c++)if(P.num[c]===1){startAt(c);break}}return}
+  if(k==='Backspace'){e.preventDefault();undo();return}
+  var dm={ArrowUp:-n,ArrowDown:n,ArrowLeft:-1,ArrowRight:1}[k];
+  if(dm===undefined||!path.length)return;e.preventDefault();
+  var h=path[path.length-1],t=h+dm;
+  if(t<0||t>=n*n||(Math.abs(dm)===1&&Math.floor(t/n)!==Math.floor(h/n)))return;
+  step(t);
+});
+
+/* ---------- 버튼 ---------- */
+$('undoBtn').onclick=undo;$('resetBtn').onclick=resetPath;$('hintBtn').onclick=hint;
+$('newBtn').onclick=function(){loadFree(+$('sizeSel').value)};
+$('sizeSel').onchange=function(){loadFree(+$('sizeSel').value)};
+function startFree(){loadFree(+$('sizeSel').value);window.scrollTo({top:0,behavior:'smooth'})}
+$('tabFree').onclick=function(){loadFree(+$('sizeSel').value)};
+$('tabDaily').onclick=function(){loadDaily()};
+function setDark(d){document.body.classList.toggle('dark',d);$('darkBtn').textContent=d?'☀️':'🌙';LS.set('zp_dark',d?1:0)}
+var dk=LS.get('zp_dark',null);setDark(dk===null?(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches):!!dk);
+$('darkBtn').onclick=function(){setDark(!document.body.classList.contains('dark'))};
+
+/* 디버그/테스트용 훅 */
+window.__zp={state:function(){return {P:P,path:path,mode:mode,rec:rec,hints:hints,sizes:sizes,nextNum:nextNum}},genPath:genPath,makePuzzle:makePuzzle,solveFrom:solveFrom,hashStr:hashStr,mulberry:mulberry};
+
+/* ---------- 시작 ---------- */
+loadDaily();
+if(HK()){board=HubKit.renderBoard($('rank'),{title:'🏆 오늘의 세트 랭킹 (합산 시간)',top:20});HubKit.moreGames($('more'))}
+try{document.querySelectorAll('ins.adsbygoogle').forEach(function(){(window.adsbygoogle=window.adsbygoogle||[]).push({})})}catch(e){}
+})();
+</script>
+</body>
+</html>
