@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<script>window.HK_I18N={"Submit to leaderboard":"ส่งไปยังลีดเดอร์บอร์ด","Enter a nickname to join the daily / weekly / all-time boards. (max 12 chars)":"กรอกชื่อเล่นเพื่อเข้าร่วมกระดานรายวัน / รายสัปดาห์ / ตลอดเวลา (สูงสุด 12 ตัวอักษร)","Nickname":"ชื่อเล่น","Submit":"ส่ง","Skip":"ข้าม","🏆 Leaderboard":"🏆 ลีดเดอร์บอร์ด","Today":"วันนี้","This week":"สัปดาห์นี้","All-time":"ตลอดเวลา","Loading…":"กำลังโหลด...","No records yet. Be the first!":"ยังไม่มีบันทึก เป็นคนแรก!","Could not load the leaderboard.":"ไม่สามารถโหลดลีดเดอร์บอร์ดได้","Can you beat me? 👇\n":"คุณเอาชนะฉันได้ไหม? 👇\n","✅ Copied":"✅ก็อปปี้","Copy and share":"คัดลอกและแบ่งปัน","🎮 More games":"เล่นเกมเพิ่มเติม","📣 Share this game":"📣 แชร์เกมนี้"," - play with me!":" - เล่นกับฉัน!","Streak and daily challenge":"สตรีคและความท้าทายรายวัน","📲 Add to Home Screen":"📲 เพิ่มไปที่หน้าจอหลัก","iPhone: tap Share → \"Add to Home Screen\".":"iPhone: แตะแชร์ → \"เพิ่มไปที่หน้าจอหลัก\"","Use the browser menu (⋮) → \"Add to Home screen\".":"ใช้เมนูเบราว์เซอร์ (⋮) → \"เพิ่มไปที่หน้าจอหลัก\"","📅 Daily challenge":"📅 ความท้าทายรายวัน","📣 Challenge a friend":"📣 ท้าเพื่อน","Close":"ปิด","🎮 Try another game":"🎮 ลองเกมอื่น","Daily ":"รายวัน ","Devils Plan hub":"ศูนย์กลางแผนปีศาจ"};</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zip Path - ปริศนาเชื่อมต่อหมายเลข, ปริศนาเส้นทางรายวันฟรีพร้อมลีดเดอร์บอร์ด</title>
+<meta name="description" content="ลากหนึ่งบรรทัดผ่านทุกเซลล์ของตาราง เชื่อมต่อตัวเลขตามลำดับโดยเริ่มจาก 1 ชุดปริศนาใหม่ประจำวัน 3 ชุดทุกวันพร้อมกระดานผู้นำเวลารวม พร้อมการฝึกฝนแบบไม่จำกัด ฟรีไม่ต้องติดตั้ง">
+<meta name="keywords" content="ปริศนา zip, เกม zip, ปริศนาเส้นทาง, ปริศนาลิงค์หมายเลข, ปริศนาหนึ่งจังหวะ, ปริศนาเส้นทางแฮมิลตัน, ปริศนารายวัน, เกมสมอง, เกมออนไลน์ฟรี">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#6c5ce7">
+<link rel="canonical" href="https://hoony8355.github.io/zip-path/th.html">
+<link rel="alternate" hreflang="ko" href="https://hoony8355.github.io/zip-path/">
+<link rel="alternate" hreflang="en" href="https://hoony8355.github.io/zip-path/en/">
+<link rel="alternate" hreflang="ja" href="https://hoony8355.github.io/zip-path/ja.html">
+<link rel="alternate" hreflang="es" href="https://hoony8355.github.io/zip-path/es.html">
+<link rel="alternate" hreflang="pt-BR" href="https://hoony8355.github.io/zip-path/pt.html">
+<link rel="alternate" hreflang="de" href="https://hoony8355.github.io/zip-path/de.html">
+<link rel="alternate" hreflang="fr" href="https://hoony8355.github.io/zip-path/fr.html">
+<link rel="alternate" hreflang="ru" href="https://hoony8355.github.io/zip-path/ru.html">
+<link rel="alternate" hreflang="id" href="https://hoony8355.github.io/zip-path/id.html">
+<link rel="alternate" hreflang="vi" href="https://hoony8355.github.io/zip-path/vi.html">
+<link rel="alternate" hreflang="th" href="https://hoony8355.github.io/zip-path/th.html">
+<link rel="alternate" hreflang="tr" href="https://hoony8355.github.io/zip-path/tr.html">
+<link rel="alternate" hreflang="it" href="https://hoony8355.github.io/zip-path/it.html">
+<link rel="alternate" hreflang="pl" href="https://hoony8355.github.io/zip-path/pl.html">
+<link rel="alternate" hreflang="nl" href="https://hoony8355.github.io/zip-path/nl.html">
+<link rel="alternate" hreflang="ar" href="https://hoony8355.github.io/zip-path/ar.html">
+<link rel="alternate" hreflang="hi" href="https://hoony8355.github.io/zip-path/hi.html">
+<link rel="alternate" hreflang="zh-CN" href="https://hoony8355.github.io/zip-path/zh-cn.html">
+<link rel="alternate" hreflang="zh-TW" href="https://hoony8355.github.io/zip-path/zh-tw.html">
+<link rel="alternate" hreflang="ms" href="https://hoony8355.github.io/zip-path/ms.html">
+<link rel="alternate" hreflang="uk" href="https://hoony8355.github.io/zip-path/uk.html">
+<link rel="alternate" hreflang="fil" href="https://hoony8355.github.io/zip-path/fil.html">
+<link rel="alternate" hreflang="x-default" href="https://hoony8355.github.io/zip-path/en/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="Zip Path - ปริศนาเชื่อมต่อหมายเลข (ปริศนารายวันฟรี)">
+<meta property="og:description" content="เชื่อมต่อตัวเลขตามลำดับจาก 1 และเติมทุกเซลล์ในหนึ่งบรรทัด ชุดปริศนา 3 ชุดใหม่ทุกวันและกระดานผู้นำเวลารวม!">
+<meta property="og:url" content="https://hoony8355.github.io/zip-path/th.html">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://hoony8355.github.io/zip-path/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="th_TH">
+<meta property="og:site_name" content="เส้นทางซิป">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Zip Path - ปริศนาเชื่อมต่อหมายเลข">
+<meta name="twitter:description" content="เชื่อมต่อตัวเลขตามลำดับจาก 1 และเติมทุกเซลล์ในหนึ่งบรรทัด ชุดปริศนา 3 ชุดใหม่ทุกวัน!">
+<meta name="twitter:image" content="https://hoony8355.github.io/zip-path/og.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"เส้นทางซิป","alternateName":"หมายเลขเชื่อมต่อปริศนาเส้นทาง","description":"ปริศนาเส้นทาง: ลากหนึ่งบรรทัดที่ลากผ่านตัวเลขตามลำดับจาก 1 และไปที่ทุกเซลล์ของตารางเพียงครั้งเดียว ชุดรายวันใหม่ การฝึกฝนไม่จำกัด และกระดานผู้นำรวมเวลา","url":"https://hoony8355.github.io/zip-path/th.html","applicationCategory":"GameApplication","genre":["Puzzle","Path puzzle","Brain game"],"operatingSystem":"Web","browserRequirements":"Modern browser with JavaScript","inLanguage":"th","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"เกมปริศนาเชื่อมต่อหมายเลขเส้นทาง Zip เป็นเกมประเภทใด","acceptedAnswer":{"@type":"Answer","text":"คุณลากเส้นต่อเนื่องหนึ่งเส้นผ่านตารางที่ลากผ่านตัวเลข 1, 2, 3 … k ตามลำดับและไปที่ทุกเซลล์เพียงครั้งเดียว คุณสามารถเลื่อนขึ้น ลง ซ้ายและขวาเท่านั้น และคุณไม่สามารถเข้าสู่เซลล์เดิมสองครั้งได้"}},{"@type":"Question","name":"มีคำตอบเดียวเหรอ? เส้นทางของฉันจะนับหรือไม่หากแตกต่างจากคำใบ้?","acceptedAnswer":{"@type":"Answer","text":"บอร์ดทุกบอร์ดถูกสร้างขึ้นจากเส้นทางการแก้ปัญหาก่อน ดังนั้นจึงสามารถแก้ไขได้เสมอ วิธีแก้ปัญหาไม่ได้ถูกกำหนดไว้เป็นพาธเดียว: หากบรรทัดของคุณไปที่ทุกเซลล์หนึ่งครั้งและส่งผ่านตัวเลขตามลำดับจาก 1 ระบบจะนับว่าเคลียร์แล้ว แม้ว่าจะแตกต่างจากต้นฉบับก็ตาม"}},{"@type":"Question","name":"ปริศนารายวันเหมือนกันสำหรับทุกคนหรือไม่?","acceptedAnswer":{"@type":"Answer","text":"ใช่. ในวันเดียวกัน (เวลาเกาหลี) ทุกคนจะได้รับกระดาน 3 ชุดเหมือนกัน โดยจะเปลี่ยนไปใช้ชุดใหม่ในเวลาเที่ยงคืน และขนาดตารางจะเปลี่ยนตามวันธรรมดา: เบาลงในวันจันทร์ และหนักขึ้นในวันสุดสัปดาห์"}},{"@type":"Question","name":"กระดานผู้นำมีการจัดอันดับอย่างไร?","acceptedAnswer":{"@type":"Answer","text":"เวลารวมของทั้ง 3 บอร์ดของชุดวันนี้ (วินาที ทศนิยมหนึ่งตัว) จะตัดสินอันดับ ยิ่งสั้นยิ่งดี แต่ละคำใบ้จะเพิ่มเวลา 10 วินาที และการป้อนชื่อเล่นจะเพิ่มคุณในกระดานรายวัน รายสัปดาห์ และตลอดเวลา"}},{"@type":"Question","name":"ถ้าฉันวาดเส้นทางผิดล่ะ?","acceptedAnswer":{"@type":"Answer","text":"เลื่อนนิ้วของคุณกลับไปยังเซลล์ก่อนหน้าเพื่อลบเส้นทีละเซลล์ หรือแตะเซลล์บนเส้นเพื่อกรอกลับ คุณยังสามารถใช้ปุ่มเลิกทำสำหรับหนึ่งเซลล์หรือรีเซ็ตเพื่อเริ่มต้นใหม่ได้ ตัวจับเวลายังคงทำงานอยู่แม้ว่าคุณจะรีเซ็ตก็ตาม"}},{"@type":"Question","name":"คำแนะนำทำงานอย่างไร?","acceptedAnswer":{"@type":"Answer","text":"ปุ่มคำแนะนำทำให้เซลล์ถัดไปที่จะเข้าชมกะพริบ การใช้งานแต่ละครั้งจะเพิ่มเวลาของคุณ 10 วินาที ดังนั้นควรบันทึกไว้หากคุณกำลังไล่ตามกระดานผู้นำ กฎเดียวกันนี้ใช้ในโหมดฝึกซ้อม"}},{"@type":"Question","name":"ฉันจำเป็นต้องสมัครหรือติดตั้งอะไรหรือไม่?","acceptedAnswer":{"@type":"Answer","text":"ไม่ เป็นเกมออนไลน์ฟรีที่ทำงานบนเบราว์เซอร์ของคุณ และบันทึกและสถิติของคุณจะถูกบันทึกไว้ในเบราว์เซอร์ของคุณเองเท่านั้น มีเพียงชื่อเล่นเท่านั้นที่จะถูกรวบรวมเมื่อคุณส่งไปยังกระดานผู้นำ"}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"บ้าน","item":"https://hoony8355.github.io/"},{"@type":"ListItem","position":2,"name":"เส้นทางซิป","item":"https://hoony8355.github.io/zip-path/th.html"}]}</script>
+<script src="https://hoony8355.github.io/site-hub/hubkit.js"></script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8240152082486968" crossorigin="anonymous"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-H78FYYLN2B"></script>
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
+gtag('js',new Date());gtag('config','G-H78FYYLN2B');
+</script>
+<style>
+:root{--bg:#f7f6ff;--fg:#25223a;--card:#ffffff;--line:#dcd8f2;--accent:#6c5ce7;--muted:#6f6b8a;--vis:#ece9ff}
+body.dark{--bg:#14121f;--fg:#ece9ff;--card:#1f1c30;--line:#37325a;--accent:#a29bfe;--muted:#a8a3c8;--vis:#2c2750}
+*{box-sizing:border-box}
+html{overflow-x:hidden}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:'Segoe UI','Apple SD Gothic Neo','Malgun Gothic',sans-serif;line-height:1.7;transition:background .25s,color .25s}
+header,main,footer{max-width:760px;margin:0 auto;padding:0 14px}
+header{display:flex;align-items:center;justify-content:space-between;padding-top:14px;gap:10px}
+h1{font-size:1.35rem;margin:0;line-height:1.35}
+h2{font-size:1.2rem;margin:1.8rem 0 .5rem}
+h3{font-size:1.02rem;margin:1.2rem 0 .3rem}
+a{color:var(--accent)}
+.sub{color:var(--muted);margin:.2rem 0 .6rem;font-size:.92rem}
+button,select{font:inherit;cursor:pointer;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:10px;padding:.45rem .8rem}
+button:hover{border-color:var(--accent)}
+button:focus-visible,#boardWrap:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+button.primary{background:var(--accent);color:#fff;border-color:var(--accent);font-weight:700}
+body.dark button.primary{color:#14121f}
+button:disabled{opacity:.45;cursor:default}
+.tabs{display:flex;gap:6px;margin:.4rem 0;flex-wrap:wrap;align-items:center}
+.tabs button.on{background:var(--accent);color:#fff;border-color:var(--accent);font-weight:700}
+body.dark .tabs button.on{color:#14121f}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin:.5rem 0;min-height:2.6rem}
+#steps{display:flex;gap:6px;flex-wrap:wrap}
+.chip{border:1px solid var(--line);background:var(--card);border-radius:99px;padding:.15rem .7rem;font-size:.85rem;font-variant-numeric:tabular-nums}
+.chip.cur{border-color:var(--accent);color:var(--accent);font-weight:700}
+.chip.ok{background:var(--vis)}
+#timer{font-variant-numeric:tabular-nums;font-weight:800;font-size:1.25rem}
+#msg{min-height:3em;text-align:center;font-weight:600;margin:.3rem 0;font-size:.95rem}
+#boardWrap{position:relative;width:min(100%,520px);aspect-ratio:1;margin:0 auto;border:3px solid var(--fg);border-radius:10px;overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none;background:var(--card)}
+#svg{display:block;width:100%;height:100%}
+.cl{fill:var(--card);stroke:var(--line);stroke-width:2}
+.cl.v{fill:var(--vis)}
+.cl.hint{fill:#ffd43b;animation:pulse .7s ease-in-out infinite alternate}
+.cl.bad{fill:#ff6b6b}
+@keyframes pulse{from{opacity:.55}to{opacity:1}}
+.nmT{font-size:40px;font-weight:800;text-anchor:middle;dominant-baseline:central;pointer-events:none;font-family:'Segoe UI','Apple SD Gothic Neo','Malgun Gothic',sans-serif}
+.win .eg{animation:glow .9s ease-in-out 2}
+@keyframes glow{50%{stroke-opacity:.45}}
+.tools{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:.8rem 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px;margin:14px 0}
+.stat{display:flex;gap:10px;flex-wrap:wrap;justify-content:space-around;text-align:center;font-size:.85rem;color:var(--muted)}
+.stat b{display:block;font-size:1.3rem;color:var(--fg)}
+.ad{min-height:280px;margin:16px 0;text-align:center;overflow:hidden}
+#doneBox{display:none}
+#doneBox pre{white-space:pre-wrap;font:inherit;margin:.4rem 0}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.55);display:none;align-items:center;justify-content:center;z-index:1000;padding:16px}
+.modal.show{display:flex}
+.modal .b{background:var(--card);color:var(--fg);border-radius:16px;padding:20px;max-width:360px;width:100%;text-align:center}
+.modal .big{font-size:2.2rem;font-weight:800;color:var(--accent);font-variant-numeric:tabular-nums}
+.modal pre{font:inherit;text-align:left;white-space:pre-wrap;background:var(--bg);border-radius:10px;padding:8px 12px;margin:.6rem 0}
+table.dt{border-collapse:collapse;width:100%;font-size:.9rem}
+table.dt th,table.dt td{border:1px solid var(--line);padding:.35rem .5rem;text-align:center}
+table.dt th{background:var(--vis)}
+details{border-top:1px solid var(--line);padding:.5rem 0}
+summary{cursor:pointer;font-weight:700}
+footer{padding-bottom:2rem;color:var(--muted);font-size:.9rem}
+</style>
+</head>
+<body>
+<header>
+  <div><h1>🧵 เส้นทางซิป - ปริศนาเส้นทางเชื่อมต่อหมายเลข</h1><div class="sub">จาก 1 ตามลำดับ ผ่านทุกเซลล์ในหนึ่งบรรทัด · ปริศนารายวันใหม่</div></div>
+  <button id="darkBtn" aria-label="สลับโหมดมืด">🌙</button>
+</header>
+<noscript><p style="max-width:760px;margin:1rem auto;padding:0 14px"><b>เส้นทางซิป</b> เป็นเกมไขปริศนาเส้นทางเชื่อมต่อหมายเลขออนไลน์ฟรีที่ทำงานบน JavaScript กรุณาเปิดใช้งาน JavaScript ในเบราว์เซอร์ของคุณ ข้อความด้านล่างสามารถอ่านได้โดยไม่ต้องใช้ JavaScript</p></noscript>
+<main>
+  <div class="tabs" role="tablist">
+    <button id="tabDaily" class="on" role="tab" aria-label="ชุดปริศนาวันนี้">📅 ปริศนารายวัน</button>
+    <button id="tabFree" role="tab" aria-label="โหมดฝึกซ้อม">🎲 ฝึกฝน</button>
+    <select id="sizeSel" aria-label="ฝึกขนาดกริด" style="display:none">
+      <option value="5">5×5</option><option value="6" selected>6×6</option><option value="7">7×7</option><option value="8">8×8</option>
+    </select>
+  </div>
+  <div class="bar"><div id="steps" aria-label="กำหนดความคืบหน้า"></div><div id="timer" aria-live="off">0:00.0</div><div id="info" class="sub" style="margin:0"></div></div>
+  <div id="msg" role="status">กดหมายเลข 1 ด้วยนิ้ว (หรือเมาส์) แล้วลากผ่านทุกเซลล์</div>
+  <div id="boardWrap" tabindex="0" aria-label="กระดานปริศนา ลากด้วยพอยน์เตอร์หรือเคลื่อนที่ด้วยปุ่มลูกศร กด Enter เพื่อเริ่มต้น"><svg id="svg" viewBox="0 0 600 600" role="img" aria-label="ตารางปริศนาเส้นทาง"></svg></div>
+  <div class="tools">
+    <button id="undoBtn" aria-label="เลิกทำหนึ่งเซลล์">↩️ เลิกทำ</button>
+    <button id="resetBtn" aria-label="รีเซ็ตเส้นทาง">🧹 รีเซ็ต</button>
+    <button id="hintBtn" aria-label="แสดงคำใบ้ (โทษ 10 วินาที)">💡 คำแนะนำ +10</button>
+    <button id="newBtn" class="primary" aria-label="ปริศนาใหม่" style="display:none">🔄 ปริศนาใหม่</button>
+  </div>
+  <section class="card" id="doneBox" aria-live="polite"></section>
+
+  <div id="rank"></div>
+
+  <div class="ad"><ins class="adsbygoogle" style="display:block;min-height:250px" data-ad-client="ca-pub-8240152082486968" data-ad-format="auto" data-full-width-responsive="true"></ins></div>
+
+  <section class="card" id="mystats"><h2 style="margin-top:0">📊 บันทึกของฉัน</h2>
+    <div class="stat"><div><b id="stSets">0</b>เคลียร์ชุดแล้ว</div><div><b id="stStreak">0</b>สตรีควัน</div><div><b id="stBest">-</b>ตั้งเวลาได้ดีที่สุด</div><div><b id="stFree">0</b>การฝึกฝนก็ชัดเจน</div></div>
+  </section>
+
+  <section class="card">
+    <h2 style="margin-top:0">Zip Path คืออะไร? ปริศนาเส้นทางเชื่อมต่อตัวเลข</h2>
+    <p>Zip Path เป็นเกมออนไลน์ฟรีที่นำความสนุกสนานในการวาดภาพในจังหวะเดียวมาสู่ปริศนาตาราง กระดานมีตัวเลขสองสามตัวเริ่มต้นจาก 1 และคุณจะชนะโดยการวาดเส้นเดียวที่ลากผ่านตัวเลขตามลำดับและไปที่ทุกเซลล์ของตารางเพียงครั้งเดียว กฎเกณฑ์ใช้เวลาไม่กี่บรรทัด แต่บนกระดานที่ใหญ่กว่า คุณต้องวางแผนเส้นทางในหัวของคุณ ดังนั้นมันจึงเป็นเรื่องจริง <b>เกมสมอง</b> และไม่ใช่เกมสะท้อนกลับง่ายๆ</p>
+    <p>ปริศนาทุกตัวถูกสร้างขึ้นโดยการสร้างเส้นทางการแก้ปัญหาที่ครอบคลุมทั้งตาราง (เส้นทางแฮมิลตัน) ก่อน จากนั้นจึงวางตัวเลขลงไป เพื่อให้ทุกกระดานสามารถแก้ไขได้เสมอ แม้ว่าคุณจะรู้สึกติดขัด คุณก็สามารถวางใจได้ว่ามีเส้นทางอยู่ มันคือก <b>ปริศนาเส้นทาง</b> คุณสามารถเล่นได้ทันทีบนโทรศัพท์ แท็บเล็ต หรือเบราว์เซอร์พีซี โดยไม่ต้องติดตั้งหรือสมัครใช้งาน</p>
+  </section>
+
+  <section class="card">
+    <h2 style="margin-top:0">วิธีการเล่นและกฎกติกา</h2>
+    <ol>
+      <li><b>เริ่มต้นที่หมายเลข 1</b>: กดเซลล์ที่มีหมายเลข 1 แล้วเริ่มจากตรงนั้น ตัวจับเวลาจะเริ่มต้นทันทีที่คุณแตะเซลล์เริ่มต้น</li>
+      <li><b>ขึ้น ลง ซ้ายหรือขวาหนึ่งเซลล์</b>: ไม่มีการเคลื่อนตัวในแนวทแยง และคุณไม่สามารถกลับเข้าสู่เซลล์ที่คุณผ่านไปแล้วได้ ไม่มีกำแพง ดังนั้นทุกเซลล์ในตารางจึงเป็นเส้นทาง</li>
+      <li><b>ตัวเลขตามลำดับ</b>: หลังจาก 1 คุณสามารถป้อนได้เฉพาะ 2 จากนั้น 3 และต่อๆ ไป คุณไม่สามารถผ่านเซลล์ตัวเลขก่อนถึงรอบได้</li>
+      <li><b>เติมทุกเซลล์</b>: เชื่อมต่อกับหมายเลขสุดท้ายโดยไม่เหลือเซลล์ว่างเพื่อล้างกระดาน เส้นทางของคุณไม่จำเป็นต้องตรงกับโซลูชันดั้งเดิม เส้นทางใดๆ ที่ตรงตามกฎจะถูกนับ</li>
+    </ol>
+    <h3>การควบคุม</h3>
+    <ul>
+      <li>ลากด้วยนิ้วหรือเมาส์โดยเริ่มจาก 1 แล้วเส้นตามมา คุณยังสามารถแตะเซลล์ทีละเซลล์ได้อีกด้วย</li>
+      <li>ย้ายกลับไปยังเซลล์ก่อนหน้า และเส้นจะลบทีละเซลล์ และการแตะเซลล์ที่อยู่บนเส้นอยู่แล้วจะย้อนกลับเส้นทางไปยังเซลล์นั้นในครั้งเดียว</li>
+      <li>ใช้คีย์บอร์ดเลือกบอร์ด กด Enter เพื่อเริ่มต้น ใช้ปุ่มลูกศรเพื่อย้าย และ Backspace เพื่อเลิกทำหนึ่งเซลล์</li>
+      <li>คำใบ้จะแสดงเซลล์ถัดไป และเพิ่มเวลาของคุณอีก 10 วินาที</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2 style="margin-top:0">โหมดและลีดเดอร์บอร์ด</h2>
+    <h3>ปริศนารายวัน</h3>
+    <p>ชุดใหม่จะเปิดในแต่ละวัน (เวลาเกาหลี) และทุกคนทั่วโลกจะแก้กระดาน 3 อันเดียวกันในวันเดียวกัน เซ็ตประกอบด้วย ง่าย, ปกติ, ยาก และ <b>เวลาทั้งหมด</b> จากสามกระดานคือบันทึกของวันนี้ หลังจากเสร็จสิ้นทั้ง 3 รายการแล้ว คุณสามารถป้อนชื่อเล่นเพื่อเข้าร่วมรายวัน รายสัปดาห์ และตลอดเวลาได้ <b>กระดานผู้นำ</b>. คำใบ้แต่ละคำจะเพิ่มเวลา 10 วินาที และหลังจากที่คุณลงทะเบียนในวันนั้น จะมีเพียงเวลาที่เร็วกว่าเท่านั้นที่จะอัปเดตรายการของคุณ</p>
+    <h3>โหมดฝึกซ้อม</h3>
+    <p>เลือกขนาดตั้งแต่ 5×5 ถึง 8×8 และไขปริศนาแบบสุ่มโดยไม่มีขีดจำกัด ไม่นับรวมในลีดเดอร์บอร์ด แต่เวลาที่ดีที่สุดของคุณสำหรับแต่ละขนาดจะถูกบันทึกไว้ในอุปกรณ์ของคุณ ดังนั้นจึงเป็นการดีสำหรับการอุ่นเครื่องก่อนไขปริศนารายวัน</p>
+    <h3>ความยากลำบากตามวันธรรมดา</h3>
+    <p>เมื่อตารางใหญ่ขึ้น จำนวนเส้นทางที่เป็นไปได้ก็ระเบิดขึ้น และปริศนาก็ยากขึ้น ในตารางเดียวกัน ตัวเลขที่น้อยลงก็หมายถึงเบาะแสที่น้อยลงด้วย ในชุด กระดานตัวที่ 1 มีตัวเลขมากมาย (ความยาวด้าน + 3) กระดานตัวที่ 2 มีจำนวนปกติ (+2) และกระดานตัวที่ 3 มีจำนวนน้อยที่สุด (+1)</p>
+    <table class="dt">
+      <thead><tr><th>วัน</th><th>กระดาน 1 (ง่าย)</th><th>กระดาน 2 (ปกติ)</th><th>กระดาน 3 (ยาก)</th></tr></thead>
+      <tbody>
+        <tr><td>จันทร์</td><td>5×5</td><td>5×5</td><td>6×6</td></tr>
+        <tr><td>อ</td><td>5×5</td><td>6×6</td><td>6×6</td></tr>
+        <tr><td>พ</td><td>5×5</td><td>6×6</td><td>7×7</td></tr>
+        <tr><td>พฤ</td><td>6×6</td><td>6×6</td><td>7×7</td></tr>
+        <tr><td>ศุกร์</td><td>6×6</td><td>7×7</td><td>7×7</td></tr>
+        <tr><td>ส</td><td>7×7</td><td>7×7</td><td>8×8</td></tr>
+        <tr><td>อาทิตย์</td><td>6×6</td><td>7×7</td><td>8×8</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <div class="ad"><ins class="adsbygoogle" style="display:block;min-height:250px" data-ad-client="ca-pub-8240152082486968" data-ad-format="auto" data-full-width-responsive="true"></ins></div>
+
+  <section class="card">
+    <h2 style="margin-top:0">เคล็ดลับการแก้: วิธีแก้ปริศนาเส้นทางให้เร็วขึ้น</h2>
+    <h3>1.ทำงานย้อนกลับจากเลขสุดท้าย</h3>
+    <p>เส้นทางมักจะเริ่มต้นที่หมายเลข 1 และสิ้นสุดที่หมายเลขสุดท้าย ใช้จุดเริ่มต้นและจุดสิ้นสุดที่กำหนดโดยวาดเส้นทางถอยหลังจากหมายเลขสุดท้ายด้วย การดันไปข้างหน้าจะทำให้คุณติดอยู่ตรงกลาง แต่การปิดจากทั้งสองด้านทำให้เซลล์ว่างที่อยู่ตรงกลางแสดงออกมา หากเซลล์ที่อยู่ถัดจากหมายเลขสุดท้ายไม่มีทางผ่านไปได้ จะต้องเข้าไปที่เซลล์นั้นก่อนจะสิ้นสุด</p>
+    <h3>2. จัดการมุมและทางตันก่อน</h3>
+    <p>เซลล์มุมมีเพื่อนบ้านเพียงสองคน และเซลล์ขอบมีสามเซลล์ เนื่องจากเส้นทางจะต้องเข้าและออกจากทุกเซลล์ มุมหนึ่งจึงถูกเชื่อมเข้ากับเพื่อนบ้านทั้งสองเสมอ ถ้าเซลล์เหลือเพื่อนบ้านที่เปิดอยู่เพียงเซลล์เดียวเนื่องจากเซลล์อื่นๆ ถูกใช้ไปแล้วหรือถูกบล็อกตามลำดับหมายเลข เซลล์นั้นจะต้องเป็นจุดสิ้นสุดของเส้นทางหรือป้อนจากทิศทางคงที่ทิศทางเดียว การแก้ไขเซลล์เหล่านี้ก่อนจะลดตัวเลือกของคุณลงอย่างมาก</p>
+    <h3>3. อย่าปล่อยให้เซลล์โดดเดี่ยว</h3>
+    <p>ทุกครั้งที่คุณวาด ให้ตรวจสอบว่าไม่มีเซลล์ที่ไม่ได้เยี่ยมชมถูกตัดออก หากเส้นที่คุณวาดทำหน้าที่เหมือนกำแพงและแยกกระดานจนพื้นที่หนึ่งถูกตัดออกจากอีกพื้นที่หนึ่ง กระดานนั้นจะไม่สามารถแก้ไขได้อีกต่อไป การพันเข้าจากขอบด้านนอกจะมั่นคงเพราะทำให้บริเวณด้านในเป็นบล็อกเดียว</p>
+    <h3>4. ตรรกะความเท่าเทียมกันของกระดานหมากรุก</h3>
+    <p>หากคุณระบายสีตารางเหมือนกระดานหมากรุก ทุกการเคลื่อนไหวจะเปลี่ยนสี ดังนั้นเส้นทางจึงสลับเป็นสีดำ สีขาว สีดำ สีขาว ระยะห่างระหว่างตัวเลขสองตัว (ระยะทางแมนฮัตตัน) และจำนวนเซลล์ที่คุณต้องผ่านระหว่างตัวเลขเหล่านั้นจะต้องมีความเท่าเทียมกันที่ตรงกัน ตัวอย่างเช่น หากหมายเลข 3 และ 4 อยู่บนเซลล์ที่มีสีเดียวกัน เซลล์จำนวนคี่จะต้องอยู่ระหว่างเซลล์เหล่านั้น นอกจากนี้ ในตารางที่มีจำนวนเซลล์เป็นจำนวนคี่ (5×5, 7×7) ทั้งสองสีจะนับต่างกันออกไป ดังนั้นทั้งจุดเริ่มต้นและจุดสิ้นสุดจะต้องอยู่ในสีที่มีเซลล์มากกว่า การรู้สิ่งนี้จะทำให้คุณสามารถตัดเส้นทางเบี่ยงที่เป็นไปไม่ได้ได้อย่างรวดเร็ว</p>
+    <h3>5. แบ่งกระดานออกเป็นส่วนๆ ตามตัวเลข</h3>
+    <p>ลองนึกถึง 1 ถึง 2, 2 ถึง 3 และต่อๆ ไปเป็นส่วนที่แยกจากกัน และกระดานขนาดใหญ่จะแตกออกเป็นปริศนาเล็กๆ หลายชิ้น ประมาณจำนวนเซลล์ที่แต่ละเซ็กเมนต์ต้องการ และเปรียบเทียบกับจำนวนเซลล์ทั้งหมดหารด้วยจำนวนเซกเมนต์ เพื่อดูว่าเซกเมนต์ใดต้องใช้ทางเบี่ยงยาว หากตัวเลขที่ปิดกันสองตัวจำเป็นต้องมีทางเบี่ยงยาวระหว่างตัวเลขเหล่านั้น นั่นเป็นสัญญาณว่าพื้นที่ว่างขนาดใหญ่จะต้องอยู่ระหว่างนั้น</p>
+    <h3>6. กรอกลับเมื่อติดขัด ถือเป็นทางเลือกสุดท้าย</h3>
+    <p>การย้อนกลับอย่างกล้าหาญเร็วกว่าการยึดติดกับเส้นทางที่ผิด การกรอกลับไม่มีการลงโทษเรื่องเวลา และมีเพียงคำใบ้เท่านั้นที่เพิ่ม 10 วินาที หากคุณกำลังเล็งไปที่ลีดเดอร์บอร์ด จำไว้ว่าคุณติดอยู่ตรงไหนเป็นเวลานานกว่า 30 วินาทีโดยไม่มีคำแนะนำ และทำซ้ำประเภทนั้นในโหมดฝึกซ้อม</p>
+  </section>
+
+  <section class="card">
+    <h2 style="margin-top:0">ทำไมปริศนานี้ถึงดีต่อสมอง</h2>
+    <p>Zip Path ใช้การรับรู้เชิงพื้นที่ การวางแผน และหน่วยความจำในการทำงานทั้งหมดในคราวเดียว คุณต้องจำลองการเคลื่อนไหวไปข้างหน้าหลายๆ ครั้งในหัว และตัดสินใจว่าจะเริ่มต้นใหม่เมื่อใดเมื่อติดขัดตามธรรมชาติ ฝึกฝนกลยุทธ์การแก้ปัญหา กระดานใช้เวลามากที่สุดหนึ่งถึงสองนาที ดังนั้นจึงเหมาะกับการเดินทางหรือการพักช่วงสั้นๆ และการแก้ปัญหาหนึ่งเซ็ตในเวลาเดียวกันทุกวันทำให้เกิดกิจวัตรการตื่นสมองแบบเบาๆ คุณยังสามารถไขปริศนาเดียวกันได้ในวันเดียวกับเพื่อนและเปรียบเทียบเวลาทั้งหมด</p>
+  </section>
+
+  <section class="card">
+    <h2 style="margin-top:0">คำถามที่พบบ่อย</h2>
+    <details><summary>เกมปริศนาเชื่อมต่อหมายเลขเส้นทาง Zip เป็นเกมประเภทใด</summary><p>คุณลากเส้นต่อเนื่องหนึ่งเส้นผ่านตารางที่ลากผ่านตัวเลข 1, 2, 3 … k ตามลำดับและไปที่ทุกเซลล์เพียงครั้งเดียว คุณสามารถเลื่อนขึ้น ลง ซ้ายและขวาเท่านั้น และคุณไม่สามารถเข้าสู่เซลล์เดิมสองครั้งได้</p></details>
+    <details><summary>มีคำตอบเดียวเหรอ? เส้นทางของฉันจะนับหรือไม่หากแตกต่างจากคำใบ้?</summary><p>บอร์ดทุกบอร์ดถูกสร้างขึ้นจากเส้นทางการแก้ปัญหาก่อน ดังนั้นจึงสามารถแก้ไขได้เสมอ วิธีแก้ปัญหาไม่ได้ถูกกำหนดไว้เป็นพาธเดียว: หากบรรทัดของคุณไปที่ทุกเซลล์หนึ่งครั้งและส่งผ่านตัวเลขตามลำดับจาก 1 ระบบจะนับว่าเคลียร์แล้ว แม้ว่าจะแตกต่างจากต้นฉบับก็ตาม</p></details>
+    <details><summary>ปริศนารายวันเหมือนกันสำหรับทุกคนหรือไม่?</summary><p>ใช่. ในวันเดียวกัน (เวลาเกาหลี) ทุกคนจะได้รับกระดาน 3 ชุดเหมือนกัน โดยจะเปลี่ยนไปใช้ชุดใหม่ในเวลาเที่ยงคืน และขนาดตารางจะเปลี่ยนตามวันธรรมดา: เบาลงในวันจันทร์ และหนักขึ้นในวันสุดสัปดาห์</p></details>
+    <details><summary>กระดานผู้นำมีการจัดอันดับอย่างไร?</summary><p>เวลารวมของทั้ง 3 บอร์ดของชุดวันนี้ (วินาที ทศนิยมหนึ่งตัว) จะตัดสินอันดับ ยิ่งสั้นยิ่งดี แต่ละคำใบ้จะเพิ่มเวลา 10 วินาที และการป้อนชื่อเล่นจะเพิ่มคุณในกระดานรายวัน รายสัปดาห์ และตลอดเวลา</p></details>
+    <details><summary>ถ้าฉันวาดเส้นทางผิดล่ะ?</summary><p>เลื่อนนิ้วของคุณกลับไปยังเซลล์ก่อนหน้าเพื่อลบเส้นทีละเซลล์ หรือแตะเซลล์บนเส้นเพื่อกรอกลับ คุณยังสามารถใช้ปุ่มเลิกทำสำหรับหนึ่งเซลล์หรือรีเซ็ตเพื่อเริ่มต้นใหม่ได้ ตัวจับเวลายังคงทำงานอยู่แม้ว่าคุณจะรีเซ็ตก็ตาม</p></details>
+    <details><summary>คำแนะนำทำงานอย่างไร?</summary><p>ปุ่มคำแนะนำทำให้เซลล์ถัดไปที่จะเข้าชมกะพริบ การใช้งานแต่ละครั้งจะเพิ่มเวลาของคุณ 10 วินาที ดังนั้นควรบันทึกไว้หากคุณกำลังไล่ตามกระดานผู้นำ กฎเดียวกันนี้ใช้ในโหมดฝึกซ้อม</p></details>
+    <details><summary>ฉันจำเป็นต้องสมัครหรือติดตั้งอะไรหรือไม่?</summary><p>ไม่ เป็นเกมออนไลน์ฟรีที่ทำงานบนเบราว์เซอร์ของคุณ และบันทึกและสถิติของคุณจะถูกบันทึกไว้ในเบราว์เซอร์ของคุณเองเท่านั้น มีเพียงชื่อเล่นเท่านั้นที่จะถูกรวบรวมเมื่อคุณส่งไปยังกระดานผู้นำ</p></details>
+  </section>
+
+  <section class="card">
+    <h2 style="margin-top:0">การอัปเดตและหมายเหตุ</h2>
+    <p>Zip Path เปิดเมื่อวันที่ 27 ธันวาคม 2026 ตารางที่ใหญ่ขึ้น รูปแบบที่มีกำแพง และการท้าทายรายสัปดาห์ได้รับการวางแผนทีละขั้นตอน ปริศนาทั้งหมดจะถูกสร้างขึ้นโดยอัตโนมัติ และชุดประจำวันจะใช้วันที่เป็นเมล็ด ดังนั้นทุกคนจะได้รับปริศนาเดียวกันโดยไม่ต้องใช้เซิร์ฟเวอร์ กรุณารายงานข้อผิดพลาดหรือข้อเสนอแนะผ่านทางเว็บไซต์ของผู้ให้บริการในส่วนท้าย โฆษณาจะแสดงเพื่อให้ครอบคลุมค่าใช้จ่ายในการดำเนินการและวางไว้เฉพาะในส่วนที่ไม่รบกวนการเล่น</p>
+  </section>
+
+  <div id="more" style="margin:1rem 0"></div>
+</main>
+<footer>
+  <p><a href="en/privacy.html">นโยบายความเป็นส่วนตัว</a> · ติดต่อ: <a href="https://hoony8355.github.io/">hoony8355.github.io</a></p>
+  <p>© 2026 เส้นทาง Zip. ปริศนาทั้งหมดจะถูกสร้างขึ้นโดยอัตโนมัติ</p>
+<p class="langnav" style="font-size:.8rem;line-height:2;margin-top:10px">🌐 <a href="https://hoony8355.github.io/zip-path/" hreflang="ko">한국어</a> · <a href="https://hoony8355.github.io/zip-path/en/" hreflang="en">English</a> · <a href="https://hoony8355.github.io/zip-path/ja.html" hreflang="ja">日本語</a> · <a href="https://hoony8355.github.io/zip-path/es.html" hreflang="es">Español</a> · <a href="https://hoony8355.github.io/zip-path/pt.html" hreflang="pt">Português</a> · <a href="https://hoony8355.github.io/zip-path/de.html" hreflang="de">Deutsch</a> · <a href="https://hoony8355.github.io/zip-path/fr.html" hreflang="fr">Français</a> · <a href="https://hoony8355.github.io/zip-path/ru.html" hreflang="ru">Русский</a> · <a href="https://hoony8355.github.io/zip-path/id.html" hreflang="id">Indonesia</a> · <a href="https://hoony8355.github.io/zip-path/vi.html" hreflang="vi">Tiếng Việt</a> · <a href="https://hoony8355.github.io/zip-path/th.html" hreflang="th">ไทย</a> · <a href="https://hoony8355.github.io/zip-path/tr.html" hreflang="tr">Türkçe</a> · <a href="https://hoony8355.github.io/zip-path/it.html" hreflang="it">Italiano</a> · <a href="https://hoony8355.github.io/zip-path/pl.html" hreflang="pl">Polski</a> · <a href="https://hoony8355.github.io/zip-path/nl.html" hreflang="nl">Nederlands</a> · <a href="https://hoony8355.github.io/zip-path/ar.html" hreflang="ar">العربية</a> · <a href="https://hoony8355.github.io/zip-path/hi.html" hreflang="hi">हिन्दी</a> · <a href="https://hoony8355.github.io/zip-path/zh-cn.html" hreflang="zh-cn">简体中文</a> · <a href="https://hoony8355.github.io/zip-path/zh-tw.html" hreflang="zh-tw">繁體中文</a> · <a href="https://hoony8355.github.io/zip-path/ms.html" hreflang="ms">Melayu</a> · <a href="https://hoony8355.github.io/zip-path/uk.html" hreflang="uk">Українська</a> · <a href="https://hoony8355.github.io/zip-path/fil.html" hreflang="fil">Filipino</a></p>
+</footer>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="ผลลัพธ์"><div class="b" id="modalBody"></div></div>
+
+<script>
+(function(){
+'use strict';
+var SITE='zip-path',BASE='https://hoony8355.github.io/zip-path/th.html';
+var $=function(id){return document.getElementById(id)};
+var LS={get:function(k,d){try{var v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set:function(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+function HK(){return window.HubKit}
+function today(){return new Date(Date.now()+324e5).toISOString().slice(0,10).replace(/-/g,'')}
+if(HK()){HubKit.init({site:(location.search.indexOf('_test=1')>-1?'_test':'zip-path-en'),order:'asc',unit:'time',name:'เส้นทางซิป',lang:'en'})}
+
+/* ---------- 난수 / 퍼즐 생성 ---------- */
+function hashStr(s){var h=2166136261>>>0;for(var i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619)>>>0}return h>>>0}
+function mulberry(a){return function(){a=(a+0x6D2B79F5)|0;var t=Math.imul(a^(a>>>15),1|a);t=(t+Math.imul(t^(t>>>7),61|t))^t;return((t^(t>>>14))>>>0)/4294967296}}
+var NBC={};
+function nbrs(n){if(NBC[n])return NBC[n];var N=n*n,a=[];for(var c=0;c<N;c++){var x=c%n,y=(c-x)/n,l=[];if(y>0)l.push(c-n);if(x>0)l.push(c-1);if(x<n-1)l.push(c+1);if(y<n-1)l.push(c+n);a.push(l)}return NBC[n]=a}
+function genPath(n,rnd){
+  var N=n*n,NB=nbrs(n);
+  for(var att=0;att<2000;att++){
+    var vis=new Uint8Array(N),path=[],nodes=0,limit=4000;
+    var dfs=function(c){
+      if(nodes>limit)return false;
+      vis[c]=1;path.push(c);nodes++;
+      if(path.length===N)return true;
+      // 가지치기: 고립 칸 / 막다른 칸 2개 이상
+      var ends=0,bad=false;
+      for(var u=0;u<N;u++){if(vis[u])continue;var d=0,l=NB[u];for(var q=0;q<l.length;q++){if(!vis[l[q]]||l[q]===c)d++}if(d===0){bad=true;break}if(d===1)ends++}
+      if(!bad&&ends<=1){
+        var cand=[],l2=NB[c];
+        for(var i=0;i<l2.length;i++){var m=l2[i];if(vis[m])continue;var dg=0,l3=NB[m];for(var j=0;j<l3.length;j++)if(!vis[l3[j]])dg++;cand.push([m,dg+(rnd()<0.3?rnd()*4:rnd()*0.9)])}
+        cand.sort(function(a,b){return a[1]-b[1]});
+        for(var z=0;z<cand.length;z++){if(dfs(cand[z][0]))return true;if(nodes>limit)break}
+      }
+      vis[c]=0;path.pop();return false;
+    };
+    if(dfs(Math.floor(rnd()*N)))return path;
+  }
+  // 최후 수단: 뱀 모양 경로
+  var p=[];for(var y=0;y<n;y++)for(var x=0;x<n;x++)p.push(y*n+(y%2?n-1-x:x));return p;
+}
+function placeNums(path,k,rnd){
+  var L=path.length,seg=(L-1)/(k-1),idx=[0],ok=true;
+  for(var j=1;j<k-1;j++){
+    var v=Math.round(j*seg+(rnd()-.5)*seg*.55);
+    v=Math.max(v,idx[j-1]+2);idx.push(v);
+  }
+  idx.push(L-1);
+  if(idx[k-1]-idx[k-2]<2)ok=false;
+  if(!ok){idx=[];for(var q=0;q<k;q++)idx.push(Math.round(q*seg))}
+  var num=new Array(L).fill(0);
+  idx.forEach(function(pi,i){num[path[pi]]=i+1});
+  return num;
+}
+function makePuzzle(n,k,seed){
+  var rnd=mulberry(seed);var path=genPath(n,rnd);
+  return {n:n,k:k,sol:path,num:placeNums(path,k,rnd)};
+}
+/* 해답 탐색(힌트용): 현재 경로에서 이어 완성하는 경로를 찾는다 */
+function solveFrom(P,cur){
+  var n=P.n,N=n*n,NB=nbrs(n),vis=new Uint8Array(N),num=P.num;
+  cur.forEach(function(c){vis[c]=1});
+  var nx=1;cur.forEach(function(c){if(num[c])nx++});
+  var out=cur.slice(),nodes=0,LIM=150000;
+  function ok(head){
+    var rem=0,ends=0,u,l,q,d;
+    for(u=0;u<N;u++){if(vis[u])continue;rem++;d=0;l=NB[u];for(q=0;q<l.length;q++){if(!vis[l[q]]||l[q]===head)d++}if(d===0)return false;if(d===1)ends++}
+    if(ends>1)return false;
+    var seen=new Uint8Array(N),st=[head],cnt=0;seen[head]=1;
+    while(st.length){var c=st.pop();l=NB[c];for(q=0;q<l.length;q++){var m=l[q];if(!vis[m]&&!seen[m]){seen[m]=1;cnt++;st.push(m)}}}
+    return cnt===rem;
+  }
+  function dfs(head,nxt){
+    if(out.length===N)return true;
+    if(++nodes>LIM)return false;
+    var l=NB[head];
+    for(var i=0;i<l.length;i++){
+      var m=l[i];if(vis[m])continue;var q=num[m];if(q&&q!==nxt)continue;
+      vis[m]=1;out.push(m);
+      if(ok(m)&&dfs(m,q?nxt+1:nxt))return true;
+      vis[m]=0;out.pop();if(nodes>LIM)return false;
+    }
+    return false;
+  }
+  if(!ok(cur[cur.length-1]))return null;
+  return dfs(cur[cur.length-1],nx)?out:null;
+}
+
+/* ---------- 상태 ---------- */
+var SIZES=[[6,7,8],[5,5,6],[5,6,6],[5,6,7],[6,6,7],[6,7,7],[7,7,8]];
+var DOW=['อาทิตย์','จันทร์','อ','พ','พฤ','ศุกร์','ส'];
+var EXTRA=[3,2,1],LEVEL=['ง่าย','ปกติ','ยาก'];
+var mode='daily',date='',sizes=[],rec={t:[],h:[]},idx=0,P=null,path=[],nextNum=1,hints=0,locked=false,solvedView=false;
+var acc=0,tStart=0,running=false,hintCell=-1,badCell=-1,hintTimer=0,pausedHidden=false,playedP=false,freeN=6;
+var board=null;
+
+function dailyPuzzle(i){var n=sizes[i];return makePuzzle(n,n+EXTRA[i],hashStr(SITE+'|'+date+'|'+i))}
+function dowOf(d){return new Date(Date.UTC(+d.slice(0,4),+d.slice(4,6)-1,+d.slice(6,8))).getUTCDay()}
+function fmtT(s){s=+s||0;var m=Math.floor(s/60),r=s-m*60;return m+':'+(r<10?'0':'')+r.toFixed(1)}
+function sum(a){return a.reduce(function(x,y){return x+y},0)}
+function r1(x){return Math.round(x*10)/10}
+function elapsed(){return (acc+(running?performance.now()-tStart:0))/1000}
+function curTime(){return elapsed()+10*hints}
+
+function loadDaily(){
+  mode='daily';date=today();sizes=SIZES[dowOf(date)];
+  rec=LS.get('zp_d_'+date,null)||{t:[],h:[],p:0};
+  if(rec.t.length>=3){idx=2;solvedView=true;P=dailyPuzzle(2);path=P.sol.slice();nextNum=P.k+1;locked=true}
+  else{idx=rec.t.length;solvedView=false;P=dailyPuzzle(idx);path=[];nextNum=1;locked=false}
+  hints=0;acc=0;running=false;hintCell=-1;playedP=!!rec.p;
+  setMsg(solvedView?'คุณล้างชุดของวันนี้ทั้งหมดแล้ว! ปริศนาใหม่จะเปิดพรุ่งนี้':'กดหมายเลข 1 ด้วยนิ้ว (หรือเมาส์) แล้วลากผ่านทุกเซลล์');
+  draw();ui();
+}
+function loadFree(n){
+  mode='free';freeN=n;sizes=[n];solvedView=false;
+  var seed=(Math.random()*4294967296)>>>0;
+  P=makePuzzle(n,n+2,seed);path=[];nextNum=1;hints=0;acc=0;running=false;locked=false;hintCell=-1;playedP=false;
+  setMsg('โหมดฝึกซ้อม · '+n+'×'+n+' · เริ่มต้นที่หมายเลข 1');
+  draw();ui();
+}
+function setMsg(t){$('msg').textContent=t}
+
+/* ---------- 그리기 ---------- */
+function hue(stage){return (255+stage*34)%360}
+function draw(){
+  var n=P.n,S=n*100,N=n*n,h='',pos={},i;
+  var svg=$('svg');svg.setAttribute('viewBox','0 0 '+S+' '+S);
+  path.forEach(function(c,k){pos[c]=k});
+  for(i=0;i<N;i++){var x=(i%n)*100,y=Math.floor(i/n)*100;
+    h+='<rect class="cl'+(pos[i]!==undefined?' v':'')+(hintCell===i?' hint':'')+(badCell===i?' bad':'')+'" x="'+x+'" y="'+y+'" width="100" height="100"/>'}
+  var stage=0,stg=[];
+  path.forEach(function(c){if(P.num[c])stage=P.num[c];stg.push(stage)});
+  h+='<g class="eg" stroke-linecap="round" stroke-linejoin="round" fill="none">';
+  for(i=1;i<path.length;i++){var a=path[i-1],b=path[i];
+    h+='<line x1="'+((a%n)*100+50)+'" y1="'+(Math.floor(a/n)*100+50)+'" x2="'+((b%n)*100+50)+'" y2="'+(Math.floor(b/n)*100+50)+'" stroke="hsl('+hue(stg[i-1])+',68%,56%)" stroke-width="34"/>'}
+  h+='</g>';
+  if(path.length&&path.length<N){var hd=path[path.length-1];h+='<circle cx="'+((hd%n)*100+50)+'" cy="'+(Math.floor(hd/n)*100+50)+'" r="22" fill="#fff" stroke="hsl('+hue(stg[stg.length-1])+',68%,40%)" stroke-width="6"/>'}
+  for(i=0;i<N;i++){var q=P.num[i];if(!q)continue;
+    var cx=(i%n)*100+50,cy=Math.floor(i/n)*100+50,on=pos[i]!==undefined;
+    h+='<circle cx="'+cx+'" cy="'+cy+'" r="35" style="fill:'+(on?'hsl('+hue(q)+',68%,42%)':'var(--fg)')+'" stroke="#fff" stroke-width="4"/>';
+    h+='<text class="nmT" x="'+cx+'" y="'+(cy+2)+'" style="fill:'+(on?'#fff':'var(--bg)')+'"'+(q>9?' font-size="34"':'')+'>'+q+'</text>'}
+  svg.innerHTML=h;
+  svg.setAttribute('class',path.length===N?'win':'');
+}
+
+/* ---------- UI ---------- */
+function updTimer(){
+  var t;
+  if(mode==='daily')t=sum(rec.t)+(solvedView?0:curTime());else t=curTime();
+  $('timer').textContent=fmtT(t);
+}
+function ui(){
+  var st='';
+  if(mode==='daily'){
+    for(var i=0;i<3;i++){var cls='chip'+(i<rec.t.length?' ok':(i===idx&&!solvedView?' cur':''));
+      st+='<span class="'+cls+'">'+(i<rec.t.length?'✅':(i+1))+' '+sizes[i]+'×'+sizes[i]+' '+LEVEL[i]+(i<rec.t.length?' · '+fmtT(rec.t[i]):'')+'</span>'}
+    $('info').textContent=hints?'คำแนะนำ '+hints+' (+'+hints*10+'s)':'';
+  }else{st='<span class="chip cur">การปฏิบัติ '+P.n+'×'+P.n+'</span>';var b=LS.get('zp_b_'+P.n,null);$('info').textContent=(hints?'คำแนะนำ '+hints+' · ':'')+(b?'ดีที่สุด '+fmtT(b):'')}
+  $('steps').innerHTML=st;
+  $('tabDaily').classList.toggle('on',mode==='daily');$('tabFree').classList.toggle('on',mode==='free');
+  $('sizeSel').style.display=mode==='free'?'':'none';$('newBtn').style.display=mode==='free'?'':'none';
+  var dis=solvedView||locked;$('undoBtn').disabled=dis||!path.length;$('resetBtn').disabled=dis||!path.length;$('hintBtn').disabled=dis;
+  updTimer();renderStats();
+  var db=$('doneBox');
+  if(mode==='daily'&&solvedView){db.style.display='block';db.innerHTML=doneHtml();var sb=$('shareBtn');if(sb)sb.onclick=function(){share(sb)}}else db.style.display='none';
+}
+function renderStats(){
+  var s=LS.get('zp_stats',{sets:0,streak:0,last:'',best:0,free:0});
+  $('stSets').textContent=s.sets;$('stStreak').textContent=s.streak;$('stBest').textContent=s.best?fmtT(s.best):'-';$('stFree').textContent=s.free||0;
+}
+function shareText(){
+  var tot=r1(sum(rec.t)),hs=sum(rec.h||[]);var d=date;
+  var l='🧵 เส้นทางซิป '+d.slice(4,6)+'/'+d.slice(6,8)+'('+DOW[dowOf(d)]+') ชุดรายวัน\n⏱ '+fmtT(tot)+(hs?' (hints '+hs+' +'+hs*10+'s)':' (ไม่มีคำแนะนำ)')+'\n';
+  rec.t.forEach(function(t,i){var n=sizes[i],r=t/(n*n);var e=r<=1.5?'🟩':r<=2.5?'🟨':r<=4?'🟧':'🟥';l+=e+' '+n+'×'+n+' '+fmtT(t)+'\n'});
+  return l+BASE;
+}
+function share(btn){var t=shareText();if(HK())HubKit.share(t,btn);else if(navigator.clipboard)navigator.clipboard.writeText(t)}
+function doneHtml(){
+  var tot=r1(sum(rec.t));
+  return '<h2 style="margin-top:0">🎉 เคลียร์เซ็ตรายวันแล้ว!</h2><div class="stat"><div><b>'+fmtT(tot)+'</b>เวลาทั้งหมด</div>'+rec.t.map(function(t,i){return '<div><b>'+fmtT(t)+'</b>'+sizes[i]+'×'+sizes[i]+'</div>'}).join('')+'</div><div class="tools"><button id="shareBtn" class="primary">📤 แบ่งปันผลลัพธ์</button><button id="goFree">🎲 โหมดฝึกซ้อม</button></div>';
+}
+document.addEventListener('click',function(e){if(e.target&&e.target.id==='goFree')startFree()});
+
+/* ---------- 타이머 ---------- */
+function startTimer(){if(!running){running=true;tStart=performance.now()}}
+function stopTimer(){if(running){acc+=performance.now()-tStart;running=false}}
+setInterval(function(){if(running)updTimer()},100);
+document.addEventListener('visibilitychange',function(){
+  if(document.hidden){if(running){stopTimer();pausedHidden=true}}
+  else if(pausedHidden){pausedHidden=false;if(!locked&&!solvedView&&path.length)startTimer()}
+});
+
+/* ---------- 플레이 로직 ---------- */
+function recompute(){nextNum=1;path.forEach(function(c){if(P.num[c])nextNum++})}
+function adj(a,b){var n=P.n,d=Math.abs(a-b);return d===n||(d===1&&Math.floor(a/n)===Math.floor(b/n))}
+function firstPlay(){
+  var t=today(),s=LS.get('zp_stats',{sets:0,streak:0,last:'',best:0,free:0});
+  if(s.last!==t){
+    var y=new Date(Date.UTC(+t.slice(0,4),+t.slice(4,6)-1,+t.slice(6,8))-864e5).toISOString().slice(0,10).replace(/-/g,'');
+    s.streak=(s.last===y)?s.streak+1:1;s.last=t;LS.set('zp_stats',s);
+  }
+  if(mode==='daily'){if(!rec.p){rec.p=1;LS.set('zp_d_'+date,rec);if(HK())HubKit.hit('p')}}
+  else if(!playedP){playedP=true;if(HK())HubKit.hit('p')}
+}
+function flashBad(c,text){
+  badCell=c;if(text)setMsg(text);draw();
+  setTimeout(function(){if(badCell===c){badCell=-1;draw()}},280);
+}
+function startAt(c){
+  if(P.num[c]!==1){setMsg('คุณต้องเริ่มต้นในเซลล์ด้วยหมายเลข 1');return false}
+  path=[c];recompute();hintCell=-1;firstPlay();startTimer();setMsg('ดี! ผ่านทุกเซลล์ผ่าน 2, 3 … ตามลำดับ');draw();ui();return true;
+}
+function tryExtend(c){
+  var q=P.num[c];
+  if(q&&q!==nextNum){flashBad(c,'คุณต้องผ่านหมายเลข '+nextNum+' first.');return}
+  path.push(c);if(q)nextNum++;hintCell=-1;
+  if(path.length===P.n*P.n){draw();win();return}
+  draw();ui();
+}
+function step(c){
+  if(locked||solvedView||!path.length)return;
+  var head=path[path.length-1];if(c===head)return;
+  if(path.length>1&&c===path[path.length-2]){var rm=path.pop();if(P.num[rm])nextNum--;hintCell=-1;draw();ui();return}
+  if(path.indexOf(c)>=0)return;
+  if(adj(head,c))tryExtend(c);
+}
+function press(c){
+  if(locked||solvedView)return;
+  if(!path.length){startAt(c);return}
+  var i=path.indexOf(c);
+  if(i>=0){if(i<path.length-1){path.length=i+1;recompute();hintCell=-1;draw();ui()}return}
+  step(c);
+}
+function undo(){if(locked||solvedView||!path.length)return;if(path.length===1){path=[];recompute();draw();ui();return}step(path[path.length-2])}
+function resetPath(){if(locked||solvedView||!path.length)return;path=[];recompute();hintCell=-1;setMsg('เริ่มต้นใหม่อีกครั้งจาก 1 (ตัวจับเวลายังคงเดินต่อไป)');draw();ui()}
+function hint(){
+  if(locked||solvedView)return;
+  if(!path.length){setMsg('เริ่มจากหมายเลข 1 ก่อน จากนั้นจึงใช้คำใบ้ได้');return}
+  var sol=P.sol,pre=0;while(pre<path.length&&path[pre]===sol[pre])pre++;
+  var nxt=-1;
+  if(pre===path.length)nxt=sol[path.length];
+  else{var f=solveFrom(P,path);if(f)nxt=f[path.length];else{path.length=pre;if(!path.length)path=[sol[0]];recompute();nxt=sol[path.length];setMsg('เส้นทางถูกปิดกั้น ดังนั้นจึงย้อนกลับไปยังจุดที่ถูกต้อง')}}
+  if(nxt<0||nxt===undefined)return;
+  hints++;hintCell=nxt;clearTimeout(hintTimer);hintTimer=setTimeout(function(){hintCell=-1;draw()},3500);
+  setMsg('💡 เซลล์ที่กระพริบคือเซลล์ถัดไป (+10 วินาที)');draw();ui();
+}
+function win(){
+  stopTimer();locked=true;
+  var t=r1(curTime());
+  if(mode==='daily'){
+    rec.t.push(t);rec.h.push(hints);LS.set('zp_d_'+date,rec);
+    if(rec.t.length>=3){finishSet();return}
+    setMsg('✅บอร์ด '+rec.t.length+' cleared! '+fmtT(t)+' · ย้ายไปบอร์ดถัดไป...');ui();
+    setTimeout(function(){idx=rec.t.length;P=dailyPuzzle(idx);path=[];nextNum=1;hints=0;acc=0;running=false;locked=false;hintCell=-1;setMsg('บอร์ดถัดไป: '+P.n+'×'+P.n+' ('+LEVEL[idx]+')');draw();ui()},1300);
+  }else{
+    var s=LS.get('zp_stats',{sets:0,streak:0,last:'',best:0,free:0});s.free=(s.free||0)+1;LS.set('zp_stats',s);
+    var key='zp_b_'+P.n,b=LS.get(key,null),nb=!b||t<b;if(nb)LS.set(key,t);
+    if(HK())HubKit.hit('c');
+    setMsg('🎉 เคลียร์แล้ว! '+fmtT(t)+(nb?' · ใหม่ที่สุด!':'')+' — กด ปริศนาใหม่ เพื่อดำเนินการต่อ');ui();
+  }
+}
+function finishSet(){
+  solvedView=true;locked=true;
+  var tot=r1(sum(rec.t));
+  var s=LS.get('zp_stats',{sets:0,streak:0,last:'',best:0,free:0});s.sets=(s.sets||0)+1;if(!s.best||tot<s.best)s.best=tot;LS.set('zp_stats',s);
+  if(HK())HubKit.hit('c');
+  setMsg('🎉 เคลียร์เซ็ตรายวันแล้ว! รวม '+fmtT(tot));ui();
+  var m=$('modalBody');
+  m.innerHTML='<h3 style="margin:0">🎉 เคลียร์เซ็ตรายวันแล้ว!</h3><div class="big">'+fmtT(tot)+'</div><pre>'+shareText().replace(/&/g,'&amp;').replace(/</g,'&lt;')+'</pre><div><button id="mShare" class="primary">📤 แบ่งปันผลลัพธ์</button> <button id="mClose">ปิด</button></div>';
+  $('modal').classList.add('show');
+  $('mShare').onclick=function(){share($('mShare'))};
+  $('mClose').onclick=function(){$('modal').classList.remove('show')};
+  if(HK()){HubKit.submit(tot,sizes.join('-')).then(function(){if(board)board.refresh()}).catch(function(){})}
+}
+
+/* ---------- 포인터 입력 ---------- */
+var wrap=$('boardWrap'),drag=false,lastPt=null,lastCell=-1;
+function cellAtPt(p){
+  var r=wrap.getBoundingClientRect(),n=P.n;
+  var x=Math.floor((p.x-r.left)/r.width*n),y=Math.floor((p.y-r.top)/r.height*n);
+  if(x<0||y<0||x>=n||y>=n)return -1;return y*n+x;
+}
+wrap.addEventListener('pointerdown',function(e){
+  e.preventDefault();wrap.focus({preventScroll:true});
+  try{wrap.setPointerCapture(e.pointerId)}catch(_){}
+  var p={x:e.clientX,y:e.clientY},c=cellAtPt(p);if(c<0)return;
+  drag=true;lastPt=p;lastCell=c;press(c);
+});
+wrap.addEventListener('pointermove',function(e){
+  if(!drag)return;e.preventDefault();
+  var evs=e.getCoalescedEvents?e.getCoalescedEvents():[];if(!evs.length)evs=[e];
+  evs.forEach(function(ev){
+    var p={x:ev.clientX,y:ev.clientY},r=wrap.getBoundingClientRect(),cs=r.width/P.n;
+    var dx=p.x-lastPt.x,dy=p.y-lastPt.y,d=Math.sqrt(dx*dx+dy*dy),k=Math.max(1,Math.ceil(d/(cs/4)));
+    for(var i=1;i<=k;i++){
+      var q={x:lastPt.x+dx*i/k,y:lastPt.y+dy*i/k},c=cellAtPt(q);
+      if(c>=0&&c!==lastCell){lastCell=c;step(c)}
+    }
+    lastPt=p;
+  });
+});
+function endDrag(){drag=false}
+wrap.addEventListener('pointerup',endDrag);wrap.addEventListener('pointercancel',endDrag);
+wrap.addEventListener('keydown',function(e){
+  var k=e.key,n=P.n;
+  if(k==='Enter'||k===' '){e.preventDefault();if(!path.length){for(var c=0;c<n*n;c++)if(P.num[c]===1){startAt(c);break}}return}
+  if(k==='Backspace'){e.preventDefault();undo();return}
+  var dm={ArrowUp:-n,ArrowDown:n,ArrowLeft:-1,ArrowRight:1}[k];
+  if(dm===undefined||!path.length)return;e.preventDefault();
+  var h=path[path.length-1],t=h+dm;
+  if(t<0||t>=n*n||(Math.abs(dm)===1&&Math.floor(t/n)!==Math.floor(h/n)))return;
+  step(t);
+});
+
+/* ---------- 버튼 ---------- */
+$('undoBtn').onclick=undo;$('resetBtn').onclick=resetPath;$('hintBtn').onclick=hint;
+$('newBtn').onclick=function(){loadFree(+$('sizeSel').value)};
+$('sizeSel').onchange=function(){loadFree(+$('sizeSel').value)};
+function startFree(){loadFree(+$('sizeSel').value);window.scrollTo({top:0,behavior:'smooth'})}
+$('tabFree').onclick=function(){loadFree(+$('sizeSel').value)};
+$('tabDaily').onclick=function(){loadDaily()};
+function setDark(d){document.body.classList.toggle('dark',d);$('darkBtn').textContent=d?'☀️':'🌙';LS.set('zp_dark',d?1:0)}
+var dk=LS.get('zp_dark',null);setDark(dk===null?(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches):!!dk);
+$('darkBtn').onclick=function(){setDark(!document.body.classList.contains('dark'))};
+
+/* 디버그/테스트용 훅 */
+window.__zp={state:function(){return {P:P,path:path,mode:mode,rec:rec,hints:hints,sizes:sizes,nextNum:nextNum}},genPath:genPath,makePuzzle:makePuzzle,solveFrom:solveFrom,hashStr:hashStr,mulberry:mulberry};
+
+/* ---------- 시작 ---------- */
+loadDaily();
+if(HK()){board=HubKit.renderBoard($('rank'),{title:'🏆 กระดานผู้นำชุดรายวัน (เวลาทั้งหมด)',top:20});HubKit.moreGames($('more'))}
+try{document.querySelectorAll('ins.adsbygoogle').forEach(function(){(window.adsbygoogle=window.adsbygoogle||[]).push({})})}catch(e){}
+})();
+</script>
+</body>
+</html>

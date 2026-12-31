@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<script>window.HK_I18N={"Submit to leaderboard":"Invia alla classifica","Enter a nickname to join the daily / weekly / all-time boards. (max 12 chars)":"Inserisci un nickname per partecipare alle bacheche giornaliere/settimanali/di tutti i tempi. (massimo 12 caratteri)","Nickname":"Soprannome","Submit":"Invia","Skip":"Salta","🏆 Leaderboard":"🏆 Classifica","Today":"Oggi","This week":"Questa settimana","All-time":"Di tutti i tempi","Loading…":"Caricamento…","No records yet. Be the first!":"Nessun record ancora. Sii il primo!","Could not load the leaderboard.":"Impossibile caricare la classifica.","Can you beat me? 👇\n":"Puoi battermi? 👇\n","✅ Copied":"✅ Copiato","Copy and share":"Copia e condividi","🎮 More games":"🎮 Altri giochi","📣 Share this game":"📣 Condividi questo gioco"," - play with me!":" - gioca con me!","Streak and daily challenge":"Serie e sfida quotidiana","📲 Add to Home Screen":"📲 Aggiungi alla schermata principale","iPhone: tap Share → \"Add to Home Screen\".":"iPhone: tocca Condividi → \"Aggiungi alla schermata iniziale\".","Use the browser menu (⋮) → \"Add to Home screen\".":"Utilizzare il menu del browser (⋮) → \"Aggiungi alla schermata iniziale\".","📅 Daily challenge":"📅 Sfida quotidiana","📣 Challenge a friend":"📣 Sfida un amico","Close":"Chiudi","🎮 Try another game":"🎮 Prova un altro gioco","Daily ":"Ogni giorno ","Devils Plan hub":"Hub del Piano del Diavolo"};</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zip Path - Puzzle con connessione numerica, puzzle con percorso giornaliero gratuito con classifica</title>
+<meta name="description" content="Disegna una linea attraverso ogni cella della griglia, collegando i numeri in ordine a partire da 1. Un nuovo set giornaliero di 3 puzzle ogni giorno con una classifica a tempo totale, oltre a pratica illimitata. Gratuito, nessuna installazione.">
+<meta name="keywords" content="puzzle zip, gioco zip, puzzle percorso, puzzle collegamento numerico, puzzle a un colpo, puzzle percorso hamiltoniano, puzzle quotidiano, gioco cerebrale, gioco online gratuito">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#6c5ce7">
+<link rel="canonical" href="https://hoony8355.github.io/zip-path/it.html">
+<link rel="alternate" hreflang="ko" href="https://hoony8355.github.io/zip-path/">
+<link rel="alternate" hreflang="en" href="https://hoony8355.github.io/zip-path/en/">
+<link rel="alternate" hreflang="ja" href="https://hoony8355.github.io/zip-path/ja.html">
+<link rel="alternate" hreflang="es" href="https://hoony8355.github.io/zip-path/es.html">
+<link rel="alternate" hreflang="pt-BR" href="https://hoony8355.github.io/zip-path/pt.html">
+<link rel="alternate" hreflang="de" href="https://hoony8355.github.io/zip-path/de.html">
+<link rel="alternate" hreflang="fr" href="https://hoony8355.github.io/zip-path/fr.html">
+<link rel="alternate" hreflang="ru" href="https://hoony8355.github.io/zip-path/ru.html">
+<link rel="alternate" hreflang="id" href="https://hoony8355.github.io/zip-path/id.html">
+<link rel="alternate" hreflang="vi" href="https://hoony8355.github.io/zip-path/vi.html">
+<link rel="alternate" hreflang="th" href="https://hoony8355.github.io/zip-path/th.html">
+<link rel="alternate" hreflang="tr" href="https://hoony8355.github.io/zip-path/tr.html">
+<link rel="alternate" hreflang="it" href="https://hoony8355.github.io/zip-path/it.html">
+<link rel="alternate" hreflang="pl" href="https://hoony8355.github.io/zip-path/pl.html">
+<link rel="alternate" hreflang="nl" href="https://hoony8355.github.io/zip-path/nl.html">
+<link rel="alternate" hreflang="ar" href="https://hoony8355.github.io/zip-path/ar.html">
+<link rel="alternate" hreflang="hi" href="https://hoony8355.github.io/zip-path/hi.html">
+<link rel="alternate" hreflang="zh-CN" href="https://hoony8355.github.io/zip-path/zh-cn.html">
+<link rel="alternate" hreflang="zh-TW" href="https://hoony8355.github.io/zip-path/zh-tw.html">
+<link rel="alternate" hreflang="ms" href="https://hoony8355.github.io/zip-path/ms.html">
+<link rel="alternate" hreflang="uk" href="https://hoony8355.github.io/zip-path/uk.html">
+<link rel="alternate" hreflang="fil" href="https://hoony8355.github.io/zip-path/fil.html">
+<link rel="alternate" hreflang="x-default" href="https://hoony8355.github.io/zip-path/en/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="Zip Path - Puzzle di collegamento dei numeri (puzzle giornaliero gratuito)">
+<meta property="og:description" content="Collega i numeri in ordine a partire da 1 e riempi ogni cella in una riga. Un nuovo set di 3 puzzle ogni giorno e una classifica a tempo totale!">
+<meta property="og:url" content="https://hoony8355.github.io/zip-path/it.html">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://hoony8355.github.io/zip-path/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="it_IT">
+<meta property="og:site_name" content="Percorso zip">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Percorso zip: puzzle di connessione dei numeri">
+<meta name="twitter:description" content="Collega i numeri in ordine a partire da 1 e riempi ogni cella in una riga. Un nuovo set di 3 puzzle ogni giorno!">
+<meta name="twitter:image" content="https://hoony8355.github.io/zip-path/og.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Percorso zip","alternateName":"Puzzle del percorso di connessione dei numeri","description":"Un puzzle di percorso: traccia una linea che passa attraverso i numeri in ordine a partire da 1 e visita ogni cella della griglia esattamente una volta. Nuovo set giornaliero, pratica illimitata e classifica a tempo totale.","url":"https://hoony8355.github.io/zip-path/it.html","applicationCategory":"GameApplication","genre":["Puzzle","Path puzzle","Brain game"],"operatingSystem":"Web","browserRequirements":"Modern browser with JavaScript","inLanguage":"it","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Che tipo di gioco è il puzzle di collegamento dei numeri del percorso Zip?","acceptedAnswer":{"@type":"Answer","text":"Traccia una linea continua attraverso una griglia che passa attraverso i numeri 1, 2, 3 … k in ordine e visita ogni cella esattamente una volta. Puoi spostarti solo su, giù, sinistra e destra e non puoi entrare nella stessa cella due volte."}},{"@type":"Question","name":"C'è una sola risposta? Il mio percorso conta se differisce dal suggerimento?","acceptedAnswer":{"@type":"Answer","text":"Ogni tavola è costruita prima da un percorso di soluzione, quindi è sempre risolvibile. La soluzione non è fissa su un percorso: se la tua linea visita ogni cella una volta e passa i numeri in ordine da 1, conta come cancellata anche se differisce dall'originale."}},{"@type":"Question","name":"Il puzzle quotidiano è uguale per tutti?","acceptedAnswer":{"@type":"Answer","text":"SÌ. Nella stessa data (ora della Corea) tutti riceveranno lo stesso set di 3 tavole. Si passa a un nuovo set a mezzanotte e la dimensione della griglia cambia in base al giorno della settimana: più leggera lunedì, più dura nei fine settimana."}},{"@type":"Question","name":"Come viene classificata la classifica?","acceptedAnswer":{"@type":"Answer","text":"Il tempo totale per tutte e 3 le tavole del set di oggi (secondi, un decimale) decide la classifica, più breve è meglio. Ogni suggerimento aggiunge 10 secondi e l'inserimento di un soprannome ti aggiunge alle bacheche giornaliere, settimanali e di tutti i tempi."}},{"@type":"Question","name":"Cosa succede se traccio una strada sbagliata?","acceptedAnswer":{"@type":"Answer","text":"Sposta il dito indietro verso la cella precedente per cancellare la riga una cella alla volta oppure tocca una cella sulla riga per riavvolgerla. Puoi anche utilizzare il pulsante Annulla per una cella o Ripristina per ricominciare. Il timer continua a funzionare anche se si ripristina."}},{"@type":"Question","name":"Come funzionano i suggerimenti?","acceptedAnswer":{"@type":"Answer","text":"Il pulsante Suggerimento fa lampeggiare la cella successiva da visitare. Ogni utilizzo aggiunge 10 secondi al tuo tempo, quindi salvali se stai inseguendo la classifica. La stessa regola si applica nella modalità pratica."}},{"@type":"Question","name":"Devo registrarmi o installare qualcosa?","acceptedAnswer":{"@type":"Answer","text":"No. È un gioco online gratuito che funziona direttamente nel tuo browser e i tuoi record e i tuoi successi vengono salvati solo nel tuo browser. Quando ti invii alla classifica viene raccolto solo un nickname."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Casa","item":"https://hoony8355.github.io/"},{"@type":"ListItem","position":2,"name":"Percorso zip","item":"https://hoony8355.github.io/zip-path/it.html"}]}</script>
+<script src="https://hoony8355.github.io/site-hub/hubkit.js"></script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8240152082486968" crossorigin="anonymous"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-H78FYYLN2B"></script>
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
+gtag('js',new Date());gtag('config','G-H78FYYLN2B');
+</script>
+<style>
+:root{--bg:#f7f6ff;--fg:#25223a;--card:#ffffff;--line:#dcd8f2;--accent:#6c5ce7;--muted:#6f6b8a;--vis:#ece9ff}
+body.dark{--bg:#14121f;--fg:#ece9ff;--card:#1f1c30;--line:#37325a;--accent:#a29bfe;--muted:#a8a3c8;--vis:#2c2750}
+*{box-sizing:border-box}
+html{overflow-x:hidden}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:'Segoe UI','Apple SD Gothic Neo','Malgun Gothic',sans-serif;line-height:1.7;transition:background .25s,color .25s}
+header,main,footer{max-width:760px;margin:0 auto;padding:0 14px}
+header{display:flex;align-items:center;justify-content:space-between;padding-top:14px;gap:10px}
+h1{font-size:1.35rem;margin:0;line-height:1.35}
+h2{font-size:1.2rem;margin:1.8rem 0 .5rem}
+h3{font-size:1.02rem;margin:1.2rem 0 .3rem}
+a{color:var(--accent)}
+.sub{color:var(--muted);margin:.2rem 0 .6rem;font-size:.92rem}
+button,select{font:inherit;cursor:pointer;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:10px;padding:.45rem .8rem}
+button:hover{border-color:var(--accent)}
+button:focus-visible,#boardWrap:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+button.primary{background:var(--accent);color:#fff;border-color:var(--accent);font-weight:700}
+body.dark button.primary{color:#14121f}
+button:disabled{opacity:.45;cursor:default}
+.tabs{display:flex;gap:6px;margin:.4rem 0;flex-wrap:wrap;align-items:center}
+.tabs button.on{background:var(--accent);color:#fff;border-color:var(--accent);font-weight:700}
+body.dark .tabs button.on{color:#14121f}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin:.5rem 0;min-height:2.6rem}
+#steps{display:flex;gap:6px;flex-wrap:wrap}
+.chip{border:1px solid var(--line);background:var(--card);border-radius:99px;padding:.15rem .7rem;font-size:.85rem;font-variant-numeric:tabular-nums}
+.chip.cur{border-color:var(--accent);color:var(--accent);font-weight:700}
+.chip.ok{background:var(--vis)}
+#timer{font-variant-numeric:tabular-nums;font-weight:800;font-size:1.25rem}
+#msg{min-height:3em;text-align:center;font-weight:600;margin:.3rem 0;font-size:.95rem}
+#boardWrap{position:relative;width:min(100%,520px);aspect-ratio:1;margin:0 auto;border:3px solid var(--fg);border-radius:10px;overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none;background:var(--card)}
+#svg{display:block;width:100%;height:100%}
+.cl{fill:var(--card);stroke:var(--line);stroke-width:2}
+.cl.v{fill:var(--vis)}
+.cl.hint{fill:#ffd43b;animation:pulse .7s ease-in-out infinite alternate}
+.cl.bad{fill:#ff6b6b}
+@keyframes pulse{from{opacity:.55}to{opacity:1}}
+.nmT{font-size:40px;font-weight:800;text-anchor:middle;dominant-baseline:central;pointer-events:none;font-family:'Segoe UI','Apple SD Gothic Neo','Malgun Gothic',sans-serif}
+.win .eg{animation:glow .9s ease-in-out 2}
+@keyframes glow{50%{stroke-opacity:.45}}
+.tools{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:.8rem 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px;margin:14px 0}
+.stat{display:flex;gap:10px;flex-wrap:wrap;justify-content:space-around;text-align:center;font-size:.85rem;color:var(--muted)}
+.stat b{display:block;font-size:1.3rem;color:var(--fg)}
+.ad{min-height:280px;margin:16px 0;text-align:center;overflow:hidden}
+#doneBox{display:none}
+#doneBox pre{white-space:pre-wrap;font:inherit;margin:.4rem 0}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.55);display:none;align-items:center;justify-content:center;z-index:1000;padding:16px}
+.modal.show{display:flex}
+.modal .b{background:var(--card);color:var(--fg);border-radius:16px;padding:20px;max-width:360px;width:100%;text-align:center}
+.modal .big{font-size:2.2rem;font-weight:800;color:var(--accent);font-variant-numeric:tabular-nums}
+.modal pre{font:inherit;text-align:left;white-space:pre-wrap;background:var(--bg);border-radius:10px;padding:8px 12px;margin:.6rem 0}
+table.dt{border-collapse:collapse;width:100%;font-size:.9rem}
+table.dt th,table.dt td{border:1px solid var(--line);padding:.35rem .5rem;text-align:center}
+table.dt th{background:var(--vis)}
+details{border-top:1px solid var(--line);padding:.5rem 0}
+summary{cursor:pointer;font-weight:700}
+footer{padding-bottom:2rem;color:var(--muted);font-size:.9rem}
+</style>
+</head>
+<body>
+<header>
+  <div><h1>🧵 Zip Path - Puzzle del percorso di connessione dei numeri</h1><div class="sub">Da 1 in ordine, attraverso ogni cella in una riga · un nuovo puzzle quotidiano</div></div>
+  <button id="darkBtn" aria-label="Attiva/disattiva la modalità oscura">🌙</button>
+</header>
+<noscript><p style="max-width:760px;margin:1rem auto;padding:0 14px"><b>Percorso zip</b> è un puzzle online gratuito con percorsi di connessione di numeri che funziona su JavaScript. Abilita JavaScript nel tuo browser. Il testo seguente può essere letto senza JavaScript.</p></noscript>
+<main>
+  <div class="tabs" role="tablist">
+    <button id="tabDaily" class="on" role="tab" aria-label="Il set di puzzle di oggi">📅 Puzzle quotidiano</button>
+    <button id="tabFree" role="tab" aria-label="Modalità pratica">🎲 Pratica</button>
+    <select id="sizeSel" aria-label="Esercitati sulla dimensione della griglia" style="display:none">
+      <option value="5">5×5</option><option value="6" selected>6×6</option><option value="7">7×7</option><option value="8">8×8</option>
+    </select>
+  </div>
+  <div class="bar"><div id="steps" aria-label="Imposta l'avanzamento"></div><div id="timer" aria-live="off">0:00.0</div><div id="info" class="sub" style="margin:0"></div></div>
+  <div id="msg" role="status">Premi il numero 1 con il dito (o il mouse) e trascina attraverso ogni cella.</div>
+  <div id="boardWrap" tabindex="0" aria-label="Scheda puzzle. Trascina con un puntatore o spostati con i tasti freccia. Premi Invio per iniziare."><svg id="svg" viewBox="0 0 600 600" role="img" aria-label="Griglia del puzzle del percorso"></svg></div>
+  <div class="tools">
+    <button id="undoBtn" aria-label="Annulla una cella">↩️ Annulla</button>
+    <button id="resetBtn" aria-label="Reimposta percorso">🧹Reimposta</button>
+    <button id="hintBtn" aria-label="Mostra suggerimento (10 secondi di penalità)">💡 Suggerimento +10</button>
+    <button id="newBtn" class="primary" aria-label="Nuovo enigma" style="display:none">🔄 Nuovo puzzle</button>
+  </div>
+  <section class="card" id="doneBox" aria-live="polite"></section>
+
+  <div id="rank"></div>
+
+  <div class="ad"><ins class="adsbygoogle" style="display:block;min-height:250px" data-ad-client="ca-pub-8240152082486968" data-ad-format="auto" data-full-width-responsive="true"></ins></div>
+
+  <section class="card" id="mystats"><h2 style="margin-top:0">📊 I miei dischi</h2>
+    <div class="stat"><div><b id="stSets">0</b>I set sono stati cancellati</div><div><b id="stStreak">0</b>Serie di giorni</div><div><b id="stBest">-</b>Miglior tempo impostato</div><div><b id="stFree">0</b>La pratica cancella</div></div>
+  </section>
+
+  <section class="card">
+    <h2 style="margin-top:0">Cos'è il percorso Zip? Un puzzle con percorsi che collegano i numeri</h2>
+    <p>Zip Path è un gioco online gratuito che porta il divertimento di disegnare un'immagine in un colpo solo in un puzzle a griglia. Il tabellone ha alcuni numeri a partire da 1 e vinci disegnando un'unica linea che attraversa i numeri in ordine e visita ogni cella della griglia esattamente una volta. Le regole richiedono poche righe, ma su tavole più grandi è necessario pianificare il percorso nella testa, quindi è reale <b>gioco del cervello</b> e non un semplice gioco di riflessi.</p>
+    <p>Ogni puzzle viene realizzato generando prima un percorso risolutivo che copra l'intera griglia (un percorso hamiltoniano) e poi inserendo dei numeri su di esso, in modo che ogni tabellone possa sempre essere risolto. Anche quando ti senti bloccato, puoi avere fiducia che esista una strada. È un <b>puzzle del percorso</b> puoi giocare istantaneamente su un telefono, tablet o browser del PC, senza installazione o registrazione.</p>
+  </section>
+
+  <section class="card">
+    <h2 style="margin-top:0">Come si gioca e le regole</h2>
+    <ol>
+      <li><b>Inizia dal numero 1</b>: premere la cella con il numero 1 e iniziare da lì. Il timer inizia nel momento in cui tocchi la cella di avvio.</li>
+      <li><b>Una cella in alto, in basso, a sinistra o a destra</b>: non ci sono movimenti diagonali e non puoi rientrare in una cella che hai superato. Non ci sono muri, quindi ogni cella della griglia è un percorso.</li>
+      <li><b>Numeri in ordine</b>: dopo 1 si può inserire solo 2, poi 3 e così via. Non puoi passare attraverso una cella numerica prima del suo turno.</li>
+      <li><b>Riempi ogni cella</b>: connettersi all'ultimo numero senza celle vuote rimaste per cancellare il tabellone. Non è necessario che il tuo percorso corrisponda alla soluzione originale; qualsiasi percorso che soddisfi le regole conta.</li>
+    </ol>
+    <h3>Controlli</h3>
+    <ul>
+      <li>Trascina con un dito o con il mouse partendo da 1 e la linea segue. Puoi anche toccare le celle una per una.</li>
+      <li>Torna indietro verso la cella precedente e la linea cancella una cella alla volta e toccando una cella già sulla linea si riavvolge immediatamente il percorso verso quella cella.</li>
+      <li>Con una tastiera, seleziona la lavagna, premi Invio per iniziare, usa i tasti freccia per spostarti e Backspace per annullare una cella.</li>
+      <li>Un suggerimento rivela la cella successiva e vengono aggiunti 10 secondi al tuo tempo.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2 style="margin-top:0">Modalità e classifica</h2>
+    <h3>Puzzle quotidiano</h3>
+    <p>Ad ogni data (ora della Corea) si apre un nuovo set e tutti in tutto il mondo risolvono le stesse 3 tavole nello stesso giorno. Il set diventa Facile, Normale, Difficile e il <b>tempo totale</b> dei tre tabelloni è il record di oggi. Dopo averli finiti tutti e tre puoi inserire un soprannome per iscriverti al quotidiano, al settimanale e all-time <b>classifiche</b>. Ogni suggerimento aggiunge 10 secondi e, dopo la registrazione per la giornata, solo un tempo più veloce aggiorna la tua voce.</p>
+    <h3>Modalità pratica</h3>
+    <p>Scegli una dimensione da 5×5 a 8×8 e risolvi enigmi casuali senza limiti. Non conta per la classifica, ma il tuo miglior tempo per ogni dimensione viene salvato sul tuo dispositivo, quindi è utile per riscaldarti prima del puzzle quotidiano.</p>
+    <h3>Difficoltà per giorno feriale</h3>
+    <p>Man mano che la griglia diventa più grande, il numero di percorsi possibili aumenta e il puzzle diventa più difficile. Sulla stessa griglia, meno numeri significano anche meno indizi. In un set, la scacchiera 1 ha molti numeri (lunghezza del lato + 3), la scacchiera 2 un numero normale (+2) e la scacchiera 3 meno (+1).</p>
+    <table class="dt">
+      <thead><tr><th>Giorno</th><th>Tabellone 1 (Facile)</th><th>Tabellone 2 (normale)</th><th>Tabellone 3 (difficile)</th></tr></thead>
+      <tbody>
+        <tr><td>Lun</td><td>5×5</td><td>5×5</td><td>6×6</td></tr>
+        <tr><td>Mar</td><td>5×5</td><td>6×6</td><td>6×6</td></tr>
+        <tr><td>Mercoledì</td><td>5×5</td><td>6×6</td><td>7×7</td></tr>
+        <tr><td>Gio</td><td>6×6</td><td>6×6</td><td>7×7</td></tr>
+        <tr><td>Ven</td><td>6×6</td><td>7×7</td><td>7×7</td></tr>
+        <tr><td>Sab</td><td>7×7</td><td>7×7</td><td>8×8</td></tr>
+        <tr><td>Sole</td><td>6×6</td><td>7×7</td><td>8×8</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <div class="ad"><ins class="adsbygoogle" style="display:block;min-height:250px" data-ad-client="ca-pub-8240152082486968" data-ad-format="auto" data-full-width-responsive="true"></ins></div>
+
+  <section class="card">
+    <h2 style="margin-top:0">Suggerimenti per la risoluzione: come risolvere i puzzle del percorso più velocemente</h2>
+    <h3>1. Lavora all'indietro dall'ultimo numero</h3>
+    <p>Il percorso solitamente inizia al numero 1 e termina all'ultimo numero. Utilizzare l'inizio e la fine fissi disegnando il percorso anche a ritroso a partire dall'ultimo numero. Spingendo solo in avanti ti ritroverai bloccato al centro, ma chiudendoti da entrambi i lati farai apparire le celle vuote al centro. Se una cella accanto all'ultimo numero non ha altra via d'uscita, deve essere visitata subito prima della fine.</p>
+    <h3>2. Gestire prima gli angoli e i vicoli ciechi</h3>
+    <p>Una cella d'angolo ha solo due vicini e una cella di bordo ne ha tre. Poiché un percorso deve entrare ed uscire da ogni cella, un angolo è effettivamente sempre unito ad entrambi i suoi vicini. Se in una cella è rimasto solo un vicino aperto perché gli altri sono già utilizzati o bloccati in ordine numerico, deve essere la fine del percorso o essere inserito da una direzione fissa. La correzione di queste celle riduce innanzitutto notevolmente le opzioni.</p>
+    <h3>3. Non lasciare mai una cella isolata</h3>
+    <p>Ogni volta che disegni, controlla che nessuna cella non visitata venga tagliata. Se la linea che hai disegnato si comporta come un muro e divide il tabellone in modo che un'area sia tagliata fuori dall'altra, quel tabellone non può più essere risolto. L'avvolgimento dal bordo esterno è stabile perché mantiene la regione interna come un unico blocco.</p>
+    <h3>4. Logica di parità a scacchiera</h3>
+    <p>Se colori la griglia come una scacchiera, ogni mossa cambia colore, quindi il percorso alterna nero, bianco, nero, bianco. La distanza tra due numeri (distanza di Manhattan) e il numero di celle che devi passare tra di loro devono avere parità corrispondente. Ad esempio, se i numeri 3 e 4 si trovano su celle dello stesso colore, tra di loro deve esserci un numero dispari di celle. Inoltre, nelle griglie con un numero dispari di celle (5×5, 7×7) i due colori differiscono di uno nel conteggio, quindi sia l'inizio che la fine devono trovarsi nel colore che ha più celle. Sapere questo ti consente di escludere rapidamente deviazioni impossibili.</p>
+    <h3>5. Dividi il tabellone in segmenti tra i numeri</h3>
+    <p>Pensa a 1 a 2, 2 a 3 e così via come a segmenti separati e una grande tavola che si divide in diversi piccoli puzzle. Stimare di quante celle ha bisogno ciascun segmento e confrontarlo con il totale delle celle diviso per il numero di segmenti per vedere quale segmento deve fare una lunga deviazione. Se due numeri vicini necessitano di una lunga deviazione tra loro, è segno che nel mezzo deve esserci un grande spazio vuoto.</p>
+    <h3>6. Riavvolgi quando bloccato, suggerimenti come ultima risorsa</h3>
+    <p>È più veloce riavvolgere coraggiosamente che restare su una strada sbagliata. Il riavvolgimento non prevede penalità di tempo e solo i suggerimenti aggiungono 10 secondi. Se stai mirando alla classifica, ricorda dove sei rimasto bloccato per più di 30 secondi senza suggerimenti e ripeti quel tipo di operazione in modalità pratica.</p>
+  </section>
+
+  <section class="card">
+    <h2 style="margin-top:0">Perché questo puzzle fa bene al cervello</h2>
+    <p>Zip Path utilizza la consapevolezza spaziale, la pianificazione e la memoria di lavoro contemporaneamente. Devi simulare diverse mosse in avanti nella tua testa e decidere da dove ricominciare quando sei bloccato pratica naturalmente la strategia di risoluzione dei problemi. Una tavola richiede da uno a due minuti al massimo, quindi è adatta per un tragitto giornaliero o per una breve pausa, e risolvere un set alla stessa ora ogni giorno costituisce una routine leggera per risvegliare il cervello. Puoi anche risolvere lo stesso puzzle lo stesso giorno di un amico e confrontare i tempi totali.</p>
+  </section>
+
+  <section class="card">
+    <h2 style="margin-top:0">Domande frequenti</h2>
+    <details><summary>Che tipo di gioco è il puzzle di collegamento dei numeri del percorso Zip?</summary><p>Traccia una linea continua attraverso una griglia che passa attraverso i numeri 1, 2, 3 … k in ordine e visita ogni cella esattamente una volta. Puoi spostarti solo su, giù, sinistra e destra e non puoi entrare nella stessa cella due volte.</p></details>
+    <details><summary>C'è una sola risposta? Il mio percorso conta se differisce dal suggerimento?</summary><p>Ogni tavola è costruita prima da un percorso di soluzione, quindi è sempre risolvibile. La soluzione non è fissa su un percorso: se la tua linea visita ogni cella una volta e passa i numeri in ordine da 1, conta come cancellata anche se differisce dall'originale.</p></details>
+    <details><summary>Il puzzle quotidiano è uguale per tutti?</summary><p>SÌ. Nella stessa data (ora della Corea) tutti riceveranno lo stesso set di 3 tavole. Si passa a un nuovo set a mezzanotte e la dimensione della griglia cambia in base al giorno della settimana: più leggera lunedì, più dura nei fine settimana.</p></details>
+    <details><summary>Come viene classificata la classifica?</summary><p>Il tempo totale per tutte e 3 le tavole del set di oggi (secondi, un decimale) decide la classifica, più breve è meglio. Ogni suggerimento aggiunge 10 secondi e l'inserimento di un soprannome ti aggiunge alle bacheche giornaliere, settimanali e di tutti i tempi.</p></details>
+    <details><summary>Cosa succede se traccio una strada sbagliata?</summary><p>Sposta il dito indietro verso la cella precedente per cancellare la riga una cella alla volta oppure tocca una cella sulla riga per riavvolgerla. Puoi anche utilizzare il pulsante Annulla per una cella o Ripristina per ricominciare. Il timer continua a funzionare anche se si ripristina.</p></details>
+    <details><summary>Come funzionano i suggerimenti?</summary><p>Il pulsante Suggerimento fa lampeggiare la cella successiva da visitare. Ogni utilizzo aggiunge 10 secondi al tuo tempo, quindi salvali se stai inseguendo la classifica. La stessa regola si applica nella modalità pratica.</p></details>
+    <details><summary>Devo registrarmi o installare qualcosa?</summary><p>No. È un gioco online gratuito che funziona direttamente nel tuo browser e i tuoi record e i tuoi successi vengono salvati solo nel tuo browser. Quando ti invii alla classifica viene raccolto solo un nickname.</p></details>
+  </section>
+
+  <section class="card">
+    <h2 style="margin-top:0">Aggiornamenti e note</h2>
+    <p>Zip Path è stato inaugurato il 27 dicembre 2026. Griglie più grandi, varianti con muri e sfide settimanali sono pianificate passo dopo passo. Tutti i puzzle vengono generati automaticamente e il set giornaliero utilizza la data come seme, quindi tutti ricevono lo stesso puzzle senza un server. Si prega di segnalare errori o feedback attraverso il sito dell'operatore nel footer. Gli annunci vengono mostrati per coprire i costi di gestione e vengono posizionati solo dove non interferiscono con il gioco.</p>
+  </section>
+
+  <div id="more" style="margin:1rem 0"></div>
+</main>
+<footer>
+  <p><a href="en/privacy.html">Informativa sulla privacy</a> · Contatto: <a href="https://hoony8355.github.io/">hoony8355.github.io</a></p>
+  <p>© 2026 Percorso Zip. Tutti i puzzle vengono generati automaticamente.</p>
+<p class="langnav" style="font-size:.8rem;line-height:2;margin-top:10px">🌐 <a href="https://hoony8355.github.io/zip-path/" hreflang="ko">한국어</a> · <a href="https://hoony8355.github.io/zip-path/en/" hreflang="en">English</a> · <a href="https://hoony8355.github.io/zip-path/ja.html" hreflang="ja">日本語</a> · <a href="https://hoony8355.github.io/zip-path/es.html" hreflang="es">Español</a> · <a href="https://hoony8355.github.io/zip-path/pt.html" hreflang="pt">Português</a> · <a href="https://hoony8355.github.io/zip-path/de.html" hreflang="de">Deutsch</a> · <a href="https://hoony8355.github.io/zip-path/fr.html" hreflang="fr">Français</a> · <a href="https://hoony8355.github.io/zip-path/ru.html" hreflang="ru">Русский</a> · <a href="https://hoony8355.github.io/zip-path/id.html" hreflang="id">Indonesia</a> · <a href="https://hoony8355.github.io/zip-path/vi.html" hreflang="vi">Tiếng Việt</a> · <a href="https://hoony8355.github.io/zip-path/th.html" hreflang="th">ไทย</a> · <a href="https://hoony8355.github.io/zip-path/tr.html" hreflang="tr">Türkçe</a> · <a href="https://hoony8355.github.io/zip-path/it.html" hreflang="it">Italiano</a> · <a href="https://hoony8355.github.io/zip-path/pl.html" hreflang="pl">Polski</a> · <a href="https://hoony8355.github.io/zip-path/nl.html" hreflang="nl">Nederlands</a> · <a href="https://hoony8355.github.io/zip-path/ar.html" hreflang="ar">العربية</a> · <a href="https://hoony8355.github.io/zip-path/hi.html" hreflang="hi">हिन्दी</a> · <a href="https://hoony8355.github.io/zip-path/zh-cn.html" hreflang="zh-cn">简体中文</a> · <a href="https://hoony8355.github.io/zip-path/zh-tw.html" hreflang="zh-tw">繁體中文</a> · <a href="https://hoony8355.github.io/zip-path/ms.html" hreflang="ms">Melayu</a> · <a href="https://hoony8355.github.io/zip-path/uk.html" hreflang="uk">Українська</a> · <a href="https://hoony8355.github.io/zip-path/fil.html" hreflang="fil">Filipino</a></p>
+</footer>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Risultato"><div class="b" id="modalBody"></div></div>
+
+<script>
+(function(){
+'use strict';
+var SITE='zip-path',BASE='https://hoony8355.github.io/zip-path/it.html';
+var $=function(id){return document.getElementById(id)};
+var LS={get:function(k,d){try{var v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set:function(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+function HK(){return window.HubKit}
+function today(){return new Date(Date.now()+324e5).toISOString().slice(0,10).replace(/-/g,'')}
+if(HK()){HubKit.init({site:(location.search.indexOf('_test=1')>-1?'_test':'zip-path-en'),order:'asc',unit:'time',name:'Percorso zip',lang:'en'})}
+
+/* ---------- 난수 / 퍼즐 생성 ---------- */
+function hashStr(s){var h=2166136261>>>0;for(var i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619)>>>0}return h>>>0}
+function mulberry(a){return function(){a=(a+0x6D2B79F5)|0;var t=Math.imul(a^(a>>>15),1|a);t=(t+Math.imul(t^(t>>>7),61|t))^t;return((t^(t>>>14))>>>0)/4294967296}}
+var NBC={};
+function nbrs(n){if(NBC[n])return NBC[n];var N=n*n,a=[];for(var c=0;c<N;c++){var x=c%n,y=(c-x)/n,l=[];if(y>0)l.push(c-n);if(x>0)l.push(c-1);if(x<n-1)l.push(c+1);if(y<n-1)l.push(c+n);a.push(l)}return NBC[n]=a}
+function genPath(n,rnd){
+  var N=n*n,NB=nbrs(n);
+  for(var att=0;att<2000;att++){
+    var vis=new Uint8Array(N),path=[],nodes=0,limit=4000;
+    var dfs=function(c){
+      if(nodes>limit)return false;
+      vis[c]=1;path.push(c);nodes++;
+      if(path.length===N)return true;
+      // 가지치기: 고립 칸 / 막다른 칸 2개 이상
+      var ends=0,bad=false;
+      for(var u=0;u<N;u++){if(vis[u])continue;var d=0,l=NB[u];for(var q=0;q<l.length;q++){if(!vis[l[q]]||l[q]===c)d++}if(d===0){bad=true;break}if(d===1)ends++}
+      if(!bad&&ends<=1){
+        var cand=[],l2=NB[c];
+        for(var i=0;i<l2.length;i++){var m=l2[i];if(vis[m])continue;var dg=0,l3=NB[m];for(var j=0;j<l3.length;j++)if(!vis[l3[j]])dg++;cand.push([m,dg+(rnd()<0.3?rnd()*4:rnd()*0.9)])}
+        cand.sort(function(a,b){return a[1]-b[1]});
+        for(var z=0;z<cand.length;z++){if(dfs(cand[z][0]))return true;if(nodes>limit)break}
+      }
+      vis[c]=0;path.pop();return false;
+    };
+    if(dfs(Math.floor(rnd()*N)))return path;
+  }
+  // 최후 수단: 뱀 모양 경로
+  var p=[];for(var y=0;y<n;y++)for(var x=0;x<n;x++)p.push(y*n+(y%2?n-1-x:x));return p;
+}
+function placeNums(path,k,rnd){
+  var L=path.length,seg=(L-1)/(k-1),idx=[0],ok=true;
+  for(var j=1;j<k-1;j++){
+    var v=Math.round(j*seg+(rnd()-.5)*seg*.55);
+    v=Math.max(v,idx[j-1]+2);idx.push(v);
+  }
+  idx.push(L-1);
+  if(idx[k-1]-idx[k-2]<2)ok=false;
+  if(!ok){idx=[];for(var q=0;q<k;q++)idx.push(Math.round(q*seg))}
+  var num=new Array(L).fill(0);
+  idx.forEach(function(pi,i){num[path[pi]]=i+1});
+  return num;
+}
+function makePuzzle(n,k,seed){
+  var rnd=mulberry(seed);var path=genPath(n,rnd);
+  return {n:n,k:k,sol:path,num:placeNums(path,k,rnd)};
+}
+/* 해답 탐색(힌트용): 현재 경로에서 이어 완성하는 경로를 찾는다 */
+function solveFrom(P,cur){
+  var n=P.n,N=n*n,NB=nbrs(n),vis=new Uint8Array(N),num=P.num;
+  cur.forEach(function(c){vis[c]=1});
+  var nx=1;cur.forEach(function(c){if(num[c])nx++});
+  var out=cur.slice(),nodes=0,LIM=150000;
+  function ok(head){
+    var rem=0,ends=0,u,l,q,d;
+    for(u=0;u<N;u++){if(vis[u])continue;rem++;d=0;l=NB[u];for(q=0;q<l.length;q++){if(!vis[l[q]]||l[q]===head)d++}if(d===0)return false;if(d===1)ends++}
+    if(ends>1)return false;
+    var seen=new Uint8Array(N),st=[head],cnt=0;seen[head]=1;
+    while(st.length){var c=st.pop();l=NB[c];for(q=0;q<l.length;q++){var m=l[q];if(!vis[m]&&!seen[m]){seen[m]=1;cnt++;st.push(m)}}}
+    return cnt===rem;
+  }
+  function dfs(head,nxt){
+    if(out.length===N)return true;
+    if(++nodes>LIM)return false;
+    var l=NB[head];
+    for(var i=0;i<l.length;i++){
+      var m=l[i];if(vis[m])continue;var q=num[m];if(q&&q!==nxt)continue;
+      vis[m]=1;out.push(m);
+      if(ok(m)&&dfs(m,q?nxt+1:nxt))return true;
+      vis[m]=0;out.pop();if(nodes>LIM)return false;
+    }
+    return false;
+  }
+  if(!ok(cur[cur.length-1]))return null;
+  return dfs(cur[cur.length-1],nx)?out:null;
+}
+
+/* ---------- 상태 ---------- */
+var SIZES=[[6,7,8],[5,5,6],[5,6,6],[5,6,7],[6,6,7],[6,7,7],[7,7,8]];
+var DOW=['Sole','Lun','Mar','Mercoledì','Gio','Ven','Sab'];
+var EXTRA=[3,2,1],LEVEL=['Facile','Normale','Difficile'];
+var mode='daily',date='',sizes=[],rec={t:[],h:[]},idx=0,P=null,path=[],nextNum=1,hints=0,locked=false,solvedView=false;
+var acc=0,tStart=0,running=false,hintCell=-1,badCell=-1,hintTimer=0,pausedHidden=false,playedP=false,freeN=6;
+var board=null;
+
+function dailyPuzzle(i){var n=sizes[i];return makePuzzle(n,n+EXTRA[i],hashStr(SITE+'|'+date+'|'+i))}
+function dowOf(d){return new Date(Date.UTC(+d.slice(0,4),+d.slice(4,6)-1,+d.slice(6,8))).getUTCDay()}
+function fmtT(s){s=+s||0;var m=Math.floor(s/60),r=s-m*60;return m+':'+(r<10?'0':'')+r.toFixed(1)}
+function sum(a){return a.reduce(function(x,y){return x+y},0)}
+function r1(x){return Math.round(x*10)/10}
+function elapsed(){return (acc+(running?performance.now()-tStart:0))/1000}
+function curTime(){return elapsed()+10*hints}
+
+function loadDaily(){
+  mode='daily';date=today();sizes=SIZES[dowOf(date)];
+  rec=LS.get('zp_d_'+date,null)||{t:[],h:[],p:0};
+  if(rec.t.length>=3){idx=2;solvedView=true;P=dailyPuzzle(2);path=P.sol.slice();nextNum=P.k+1;locked=true}
+  else{idx=rec.t.length;solvedView=false;P=dailyPuzzle(idx);path=[];nextNum=1;locked=false}
+  hints=0;acc=0;running=false;hintCell=-1;playedP=!!rec.p;
+  setMsg(solvedView?'Hai completato tutto il set di oggi! Domani apriranno nuovi puzzle.':'Premi il numero 1 con il dito (o il mouse) e trascina attraverso ogni cella.');
+  draw();ui();
+}
+function loadFree(n){
+  mode='free';freeN=n;sizes=[n];solvedView=false;
+  var seed=(Math.random()*4294967296)>>>0;
+  P=makePuzzle(n,n+2,seed);path=[];nextNum=1;hints=0;acc=0;running=false;locked=false;hintCell=-1;playedP=false;
+  setMsg('Modalità pratica · '+n+'×'+n+' · Inizia dal numero 1.');
+  draw();ui();
+}
+function setMsg(t){$('msg').textContent=t}
+
+/* ---------- 그리기 ---------- */
+function hue(stage){return (255+stage*34)%360}
+function draw(){
+  var n=P.n,S=n*100,N=n*n,h='',pos={},i;
+  var svg=$('svg');svg.setAttribute('viewBox','0 0 '+S+' '+S);
+  path.forEach(function(c,k){pos[c]=k});
+  for(i=0;i<N;i++){var x=(i%n)*100,y=Math.floor(i/n)*100;
+    h+='<rect class="cl'+(pos[i]!==undefined?' v':'')+(hintCell===i?' hint':'')+(badCell===i?' bad':'')+'" x="'+x+'" y="'+y+'" width="100" height="100"/>'}
+  var stage=0,stg=[];
+  path.forEach(function(c){if(P.num[c])stage=P.num[c];stg.push(stage)});
+  h+='<g class="eg" stroke-linecap="round" stroke-linejoin="round" fill="none">';
+  for(i=1;i<path.length;i++){var a=path[i-1],b=path[i];
+    h+='<line x1="'+((a%n)*100+50)+'" y1="'+(Math.floor(a/n)*100+50)+'" x2="'+((b%n)*100+50)+'" y2="'+(Math.floor(b/n)*100+50)+'" stroke="hsl('+hue(stg[i-1])+',68%,56%)" stroke-width="34"/>'}
+  h+='</g>';
+  if(path.length&&path.length<N){var hd=path[path.length-1];h+='<circle cx="'+((hd%n)*100+50)+'" cy="'+(Math.floor(hd/n)*100+50)+'" r="22" fill="#fff" stroke="hsl('+hue(stg[stg.length-1])+',68%,40%)" stroke-width="6"/>'}
+  for(i=0;i<N;i++){var q=P.num[i];if(!q)continue;
+    var cx=(i%n)*100+50,cy=Math.floor(i/n)*100+50,on=pos[i]!==undefined;
+    h+='<circle cx="'+cx+'" cy="'+cy+'" r="35" style="fill:'+(on?'hsl('+hue(q)+',68%,42%)':'var(--fg)')+'" stroke="#fff" stroke-width="4"/>';
+    h+='<text class="nmT" x="'+cx+'" y="'+(cy+2)+'" style="fill:'+(on?'#fff':'var(--bg)')+'"'+(q>9?' font-size="34"':'')+'>'+q+'</text>'}
+  svg.innerHTML=h;
+  svg.setAttribute('class',path.length===N?'win':'');
+}
+
+/* ---------- UI ---------- */
+function updTimer(){
+  var t;
+  if(mode==='daily')t=sum(rec.t)+(solvedView?0:curTime());else t=curTime();
+  $('timer').textContent=fmtT(t);
+}
+function ui(){
+  var st='';
+  if(mode==='daily'){
+    for(var i=0;i<3;i++){var cls='chip'+(i<rec.t.length?' ok':(i===idx&&!solvedView?' cur':''));
+      st+='<span class="'+cls+'">'+(i<rec.t.length?'✅':(i+1))+' '+sizes[i]+'×'+sizes[i]+' '+LEVEL[i]+(i<rec.t.length?' · '+fmtT(rec.t[i]):'')+'</span>'}
+    $('info').textContent=hints?'Suggerimenti '+hints+' (+'+hints*10+'s)':'';
+  }else{st='<span class="chip cur">Pratica '+P.n+'×'+P.n+'</span>';var b=LS.get('zp_b_'+P.n,null);$('info').textContent=(hints?'Suggerimenti '+hints+' · ':'')+(b?'Migliore '+fmtT(b):'')}
+  $('steps').innerHTML=st;
+  $('tabDaily').classList.toggle('on',mode==='daily');$('tabFree').classList.toggle('on',mode==='free');
+  $('sizeSel').style.display=mode==='free'?'':'none';$('newBtn').style.display=mode==='free'?'':'none';
+  var dis=solvedView||locked;$('undoBtn').disabled=dis||!path.length;$('resetBtn').disabled=dis||!path.length;$('hintBtn').disabled=dis;
+  updTimer();renderStats();
+  var db=$('doneBox');
+  if(mode==='daily'&&solvedView){db.style.display='block';db.innerHTML=doneHtml();var sb=$('shareBtn');if(sb)sb.onclick=function(){share(sb)}}else db.style.display='none';
+}
+function renderStats(){
+  var s=LS.get('zp_stats',{sets:0,streak:0,last:'',best:0,free:0});
+  $('stSets').textContent=s.sets;$('stStreak').textContent=s.streak;$('stBest').textContent=s.best?fmtT(s.best):'-';$('stFree').textContent=s.free||0;
+}
+function shareText(){
+  var tot=r1(sum(rec.t)),hs=sum(rec.h||[]);var d=date;
+  var l='🧵 Percorso zip '+d.slice(4,6)+'/'+d.slice(6,8)+'('+DOW[dowOf(d)]+') Impostazione giornaliera\n⏱ '+fmtT(tot)+(hs?' (hints '+hs+' +'+hs*10+'s)':' (nessun suggerimento)')+'\n';
+  rec.t.forEach(function(t,i){var n=sizes[i],r=t/(n*n);var e=r<=1.5?'🟩':r<=2.5?'🟨':r<=4?'🟧':'🟥';l+=e+' '+n+'×'+n+' '+fmtT(t)+'\n'});
+  return l+BASE;
+}
+function share(btn){var t=shareText();if(HK())HubKit.share(t,btn);else if(navigator.clipboard)navigator.clipboard.writeText(t)}
+function doneHtml(){
+  var tot=r1(sum(rec.t));
+  return '<h2 style="margin-top:0">🎉 Set giornaliero cancellato!</h2><div class="stat"><div><b>'+fmtT(tot)+'</b>Tempo totale</div>'+rec.t.map(function(t,i){return '<div><b>'+fmtT(t)+'</b>'+sizes[i]+'×'+sizes[i]+'</div>'}).join('')+'</div><div class="tools"><button id="shareBtn" class="primary">📤 Condividi il risultato</button><button id="goFree">🎲 Modalità pratica</button></div>';
+}
+document.addEventListener('click',function(e){if(e.target&&e.target.id==='goFree')startFree()});
+
+/* ---------- 타이머 ---------- */
+function startTimer(){if(!running){running=true;tStart=performance.now()}}
+function stopTimer(){if(running){acc+=performance.now()-tStart;running=false}}
+setInterval(function(){if(running)updTimer()},100);
+document.addEventListener('visibilitychange',function(){
+  if(document.hidden){if(running){stopTimer();pausedHidden=true}}
+  else if(pausedHidden){pausedHidden=false;if(!locked&&!solvedView&&path.length)startTimer()}
+});
+
+/* ---------- 플레이 로직 ---------- */
+function recompute(){nextNum=1;path.forEach(function(c){if(P.num[c])nextNum++})}
+function adj(a,b){var n=P.n,d=Math.abs(a-b);return d===n||(d===1&&Math.floor(a/n)===Math.floor(b/n))}
+function firstPlay(){
+  var t=today(),s=LS.get('zp_stats',{sets:0,streak:0,last:'',best:0,free:0});
+  if(s.last!==t){
+    var y=new Date(Date.UTC(+t.slice(0,4),+t.slice(4,6)-1,+t.slice(6,8))-864e5).toISOString().slice(0,10).replace(/-/g,'');
+    s.streak=(s.last===y)?s.streak+1:1;s.last=t;LS.set('zp_stats',s);
+  }
+  if(mode==='daily'){if(!rec.p){rec.p=1;LS.set('zp_d_'+date,rec);if(HK())HubKit.hit('p')}}
+  else if(!playedP){playedP=true;if(HK())HubKit.hit('p')}
+}
+function flashBad(c,text){
+  badCell=c;if(text)setMsg(text);draw();
+  setTimeout(function(){if(badCell===c){badCell=-1;draw()}},280);
+}
+function startAt(c){
+  if(P.num[c]!==1){setMsg('Devi iniziare dalla cella con il numero 1.');return false}
+  path=[c];recompute();hintCell=-1;firstPlay();startTimer();setMsg('Bene! Attraversa ogni cella, passando 2, 3... in ordine.');draw();ui();return true;
+}
+function tryExtend(c){
+  var q=P.num[c];
+  if(q&&q!==nextNum){flashBad(c,'Devi passare il numero '+nextNum+' first.');return}
+  path.push(c);if(q)nextNum++;hintCell=-1;
+  if(path.length===P.n*P.n){draw();win();return}
+  draw();ui();
+}
+function step(c){
+  if(locked||solvedView||!path.length)return;
+  var head=path[path.length-1];if(c===head)return;
+  if(path.length>1&&c===path[path.length-2]){var rm=path.pop();if(P.num[rm])nextNum--;hintCell=-1;draw();ui();return}
+  if(path.indexOf(c)>=0)return;
+  if(adj(head,c))tryExtend(c);
+}
+function press(c){
+  if(locked||solvedView)return;
+  if(!path.length){startAt(c);return}
+  var i=path.indexOf(c);
+  if(i>=0){if(i<path.length-1){path.length=i+1;recompute();hintCell=-1;draw();ui()}return}
+  step(c);
+}
+function undo(){if(locked||solvedView||!path.length)return;if(path.length===1){path=[];recompute();draw();ui();return}step(path[path.length-2])}
+function resetPath(){if(locked||solvedView||!path.length)return;path=[];recompute();hintCell=-1;setMsg('Ricomincia da 1. (Il timer continua a scorrere)');draw();ui()}
+function hint(){
+  if(locked||solvedView)return;
+  if(!path.length){setMsg('Inizia prima dal numero 1, poi puoi usare un suggerimento.');return}
+  var sol=P.sol,pre=0;while(pre<path.length&&path[pre]===sol[pre])pre++;
+  var nxt=-1;
+  if(pre===path.length)nxt=sol[path.length];
+  else{var f=solveFrom(P,path);if(f)nxt=f[path.length];else{path.length=pre;if(!path.length)path=[sol[0]];recompute();nxt=sol[path.length];setMsg('Il percorso era bloccato, quindi è stato riavvolto fino a un punto valido.')}}
+  if(nxt<0||nxt===undefined)return;
+  hints++;hintCell=nxt;clearTimeout(hintTimer);hintTimer=setTimeout(function(){hintCell=-1;draw()},3500);
+  setMsg('💡 La cella lampeggiante è quella successiva. (+10 secondi)');draw();ui();
+}
+function win(){
+  stopTimer();locked=true;
+  var t=r1(curTime());
+  if(mode==='daily'){
+    rec.t.push(t);rec.h.push(hints);LS.set('zp_d_'+date,rec);
+    if(rec.t.length>=3){finishSet();return}
+    setMsg('✅ Consiglio '+rec.t.length+' cleared! '+fmtT(t)+' · Passando alla scheda successiva...');ui();
+    setTimeout(function(){idx=rec.t.length;P=dailyPuzzle(idx);path=[];nextNum=1;hints=0;acc=0;running=false;locked=false;hintCell=-1;setMsg('Scheda successiva: '+P.n+'×'+P.n+' ('+LEVEL[idx]+')');draw();ui()},1300);
+  }else{
+    var s=LS.get('zp_stats',{sets:0,streak:0,last:'',best:0,free:0});s.free=(s.free||0)+1;LS.set('zp_stats',s);
+    var key='zp_b_'+P.n,b=LS.get(key,null),nb=!b||t<b;if(nb)LS.set(key,t);
+    if(HK())HubKit.hit('c');
+    setMsg('🎉 Cancellato! '+fmtT(t)+(nb?' · Nuovo migliore!':'')+' — premi Nuovo puzzle per continuare.');ui();
+  }
+}
+function finishSet(){
+  solvedView=true;locked=true;
+  var tot=r1(sum(rec.t));
+  var s=LS.get('zp_stats',{sets:0,streak:0,last:'',best:0,free:0});s.sets=(s.sets||0)+1;if(!s.best||tot<s.best)s.best=tot;LS.set('zp_stats',s);
+  if(HK())HubKit.hit('c');
+  setMsg('🎉 Set giornaliero cancellato! Totale '+fmtT(tot));ui();
+  var m=$('modalBody');
+  m.innerHTML='<h3 style="margin:0">🎉 Set giornaliero cancellato!</h3><div class="big">'+fmtT(tot)+'</div><pre>'+shareText().replace(/&/g,'&amp;').replace(/</g,'&lt;')+'</pre><div><button id="mShare" class="primary">📤 Condividi il risultato</button> <button id="mClose">Chiudi</button></div>';
+  $('modal').classList.add('show');
+  $('mShare').onclick=function(){share($('mShare'))};
+  $('mClose').onclick=function(){$('modal').classList.remove('show')};
+  if(HK()){HubKit.submit(tot,sizes.join('-')).then(function(){if(board)board.refresh()}).catch(function(){})}
+}
+
+/* ---------- 포인터 입력 ---------- */
+var wrap=$('boardWrap'),drag=false,lastPt=null,lastCell=-1;
+function cellAtPt(p){
+  var r=wrap.getBoundingClientRect(),n=P.n;
+  var x=Math.floor((p.x-r.left)/r.width*n),y=Math.floor((p.y-r.top)/r.height*n);
+  if(x<0||y<0||x>=n||y>=n)return -1;return y*n+x;
+}
+wrap.addEventListener('pointerdown',function(e){
+  e.preventDefault();wrap.focus({preventScroll:true});
+  try{wrap.setPointerCapture(e.pointerId)}catch(_){}
+  var p={x:e.clientX,y:e.clientY},c=cellAtPt(p);if(c<0)return;
+  drag=true;lastPt=p;lastCell=c;press(c);
+});
+wrap.addEventListener('pointermove',function(e){
+  if(!drag)return;e.preventDefault();
+  var evs=e.getCoalescedEvents?e.getCoalescedEvents():[];if(!evs.length)evs=[e];
+  evs.forEach(function(ev){
+    var p={x:ev.clientX,y:ev.clientY},r=wrap.getBoundingClientRect(),cs=r.width/P.n;
+    var dx=p.x-lastPt.x,dy=p.y-lastPt.y,d=Math.sqrt(dx*dx+dy*dy),k=Math.max(1,Math.ceil(d/(cs/4)));
+    for(var i=1;i<=k;i++){
+      var q={x:lastPt.x+dx*i/k,y:lastPt.y+dy*i/k},c=cellAtPt(q);
+      if(c>=0&&c!==lastCell){lastCell=c;step(c)}
+    }
+    lastPt=p;
+  });
+});
+function endDrag(){drag=false}
+wrap.addEventListener('pointerup',endDrag);wrap.addEventListener('pointercancel',endDrag);
+wrap.addEventListener('keydown',function(e){
+  var k=e.key,n=P.n;
+  if(k==='Enter'||k===' '){e.preventDefault();if(!path.length){for(var c=0;c<n*n;c++)if(P.num[c]===1){startAt(c);break}}return}
+  if(k==='Backspace'){e.preventDefault();undo();return}
+  var dm={ArrowUp:-n,ArrowDown:n,ArrowLeft:-1,ArrowRight:1}[k];
+  if(dm===undefined||!path.length)return;e.preventDefault();
+  var h=path[path.length-1],t=h+dm;
+  if(t<0||t>=n*n||(Math.abs(dm)===1&&Math.floor(t/n)!==Math.floor(h/n)))return;
+  step(t);
+});
+
+/* ---------- 버튼 ---------- */
+$('undoBtn').onclick=undo;$('resetBtn').onclick=resetPath;$('hintBtn').onclick=hint;
+$('newBtn').onclick=function(){loadFree(+$('sizeSel').value)};
+$('sizeSel').onchange=function(){loadFree(+$('sizeSel').value)};
+function startFree(){loadFree(+$('sizeSel').value);window.scrollTo({top:0,behavior:'smooth'})}
+$('tabFree').onclick=function(){loadFree(+$('sizeSel').value)};
+$('tabDaily').onclick=function(){loadDaily()};
+function setDark(d){document.body.classList.toggle('dark',d);$('darkBtn').textContent=d?'☀️':'🌙';LS.set('zp_dark',d?1:0)}
+var dk=LS.get('zp_dark',null);setDark(dk===null?(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches):!!dk);
+$('darkBtn').onclick=function(){setDark(!document.body.classList.contains('dark'))};
+
+/* 디버그/테스트용 훅 */
+window.__zp={state:function(){return {P:P,path:path,mode:mode,rec:rec,hints:hints,sizes:sizes,nextNum:nextNum}},genPath:genPath,makePuzzle:makePuzzle,solveFrom:solveFrom,hashStr:hashStr,mulberry:mulberry};
+
+/* ---------- 시작 ---------- */
+loadDaily();
+if(HK()){board=HubKit.renderBoard($('rank'),{title:'🏆 Classifica giornaliera del set (tempo totale)',top:20});HubKit.moreGames($('more'))}
+try{document.querySelectorAll('ins.adsbygoogle').forEach(function(){(window.adsbygoogle=window.adsbygoogle||[]).push({})})}catch(e){}
+})();
+</script>
+</body>
+</html>
